@@ -1,52 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T02:44:59.184Z",
+  "atualizadoEm": "2026-11-30T22:41:28.352Z",
   "liturgias": {
-    "2026-11-29": {
-      "data": "29/11/2026",
-      "liturgia": "1º Domingo do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ó Deus todo-poderoso, concedei aos vossos fiéis o ardente desejo de acorrer com boas obras ao encontro do vosso Cristo que vem, para que, colocados à sua direita, mereçam possuir o reino celeste. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, os dons que vos oferecemos dentre os bens que nos destes; e os santos mistérios, que nos dais celebrar no tempo, se convertam para nós em prêmio de redenção eterna. Por Cristo, nosso Senhor.",
-        "comunhao": "Fazei frutificar em nós, Senhor, a participação nos vossos mistérios; eles nos levem a amar desde agora os bens do céu e, caminhando entre as coisas que passam, abraçar as que não passam. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 63,16-17.19; 64,2-7",
-            "titulo": "Leitura do livro do profeta Isaías",
-            "texto": "Senhor, tu és nosso pai, nosso redentor; eterno é o teu nome. 17Como nos deixaste andar longe de teus caminhos e endureceste nossos corações para não termos o teu temor? Por amor de teus servos, das tribos de tua herança, volta atrás. 19Ah! se rompesses os céus e descesses! As montanhas se desmanchariam diante de ti. 64,2Desceste, pois, e as montanhas se derreteram diante de ti. 3Nunca se ouviu dizer nem chegou aos ouvidos de ninguém, jamais olhos viram que um Deus, exceto tu, tenha feito tanto pelos que nele esperam. 4Vens ao encontro de quem pratica a justiça com alegria, de quem se lembra de ti em teus caminhos. Tu te irritaste, porque nós pecamos; é nos caminhos de outrora que seremos salvos. 5Todos nós nos tornamos imundície, e todas as nossas boas obras são como um pano sujo; murchamos todos como folhas, e nossas maldades empurram-nos como o vento. 6Não há quem invoque teu nome, quem se levante para encontrar-se contigo; escondeste de nós tua face e nos entregaste à mercê da nossa maldade. 7Assim mesmo, Senhor, tu és nosso pai, nós somos barro; tu, nosso oleiro, e nós todos, obra de tuas mãos."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 79(80)",
-            "refrao": "Iluminai a vossa face sobre nós, convertei-nos, para que sejamos salvos!",
-            "texto": "– Ó pastor de Israel, prestai ouvidos. Vós que sobre os querubins vos assentais, aparecei cheio de glória e esplendor! Despertai vosso poder, ó nosso Deus, e vinde logo nos trazer a salvação!\n– Voltai-vos para nós, Deus do universo! Olhai dos altos céus e observai. Visitai a vossa vinha e protegei-a! Foi a vossa mão direita que a plantou; protegei-a, e ao rebento que firmastes!\n– Pousai a mão por sobre o vosso protegido, o filho do homem que escolhestes para vós! E nunca mais vos deixaremos, Senhor Deus! Dai-nos vida, e louvaremos vosso nome!"
-          }
-        ],
-        "segundaLeitura": [
-          {
-            "referencia": "1Cor 1,3-9",
-            "titulo": "Leitura da primeira carta de São Paulo aos Coríntios",
-            "texto": "Irmãos, 3para vós, graça e paz da parte de Deus, nosso Pai, e do Senhor Jesus Cristo. 4Dou graças a Deus sempre a vosso respeito, por causa da graça que Deus vos concedeu em Cristo Jesus: 5nele fostes enriquecidos em tudo, em toda palavra e em todo conhecimento, 6à medida que o testemunho sobre Cristo se confirmou entre vós. 7Assim, não tendes falta de nenhum dom, vós que aguardais a revelação do Senhor nosso, Jesus Cristo. 8É ele também que vos dará perseverança em vosso procedimento irrepreensível até o fim, até o dia de nosso Senhor, Jesus Cristo. 9Deus é fiel; por ele fostes chamados à comunhão com seu Filho, Jesus Cristo, Senhor nosso."
-          }
-        ],
-        "evangelho": [
-          {
-            "referencia": "Mc 13,33-37",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
-            "texto": "Naquele tempo, disse Jesus aos seus discípulos: 33“Cuidado! Ficai atentos, porque não sabeis quando chegará o momento. 34É como um homem que, ao partir para o estrangeiro, deixou sua casa sob a responsabilidade de seus empregados, distribuindo a cada um sua tarefa. E mandou o porteiro ficar vigiando. 35Vigiai, portanto, porque não sabeis quando o dono da casa vem: à tarde, à meia-noite, de madrugada ou ao amanhecer. 36Para que não suceda que, vindo de repente, ele vos encontre dormindo. 37O que vos digo, digo a todos: vigiai!”"
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "A vós, meu Deus, elevo a minha alma, e confio em vós. Que eu não seja envergonhado, nem se riam de mim os meus inimigos! Pois não será desiludido quem em vós espera. (Cf. Sl 24, 1-3)",
-        "comunhao": "O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas. (Cf. Sl 84, 13)"
-      }
-    },
     "2026-11-30": {
       "data": "30/11/2026",
       "liturgia": "Santo André, Apóstolo, Festa",
@@ -285,6 +239,52 @@
       "antifonas": {
         "entrada": "Vinde, Senhor, que estais sentado acima dos querubins; mostrai-nos a vossa face, e seremos salvos. (Cf. Sl 79,4 2)",
         "comunhao": "Eis que venho logo, diz o Senhor, e trago comigo a recompensa; darei a cada um segundo as suas obras. (Cf. Ap 22,12)"
+      }
+    },
+    "2026-12-06": {
+      "data": "06/12/2026",
+      "liturgia": "2º Domingo do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Ó Deus todo-poderoso e cheio de misericórdia, que nenhuma atividade terrena nos impeça de correr ao encontro do vosso Filho, mas, instruídos pela celeste sabedoria, participemos da vida daquele que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos suplicamos, Senhor, que saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 40,1-5.9-11",
+            "titulo": "Leitura do livro do profeta Isaías",
+            "texto": "″Consolai o meu povo, consolai-o – diz o vosso Deus. 2Falai ao coração de Jerusalém e dizei em alta voz que sua servidão acabou e a expiação de suas culpas foi cumprida; ela recebeu das mãos do Senhor o dobro por todos os seus pecados”. 3Grita uma voz: “Preparai no deserto o caminho do Senhor, aplainai na solidão a estrada de nosso Deus. 4Nivelem-se todos os vales, rebaixem-se todos os montes e colinas; endireite-se o que é torto e alisem-se as asperezas: 5a glória do Senhor então se manifestará, e todos os homens verão juntamente o que a boca do Senhor falou. 9Sobe a um alto monte, tu, que trazes a boa-nova a Sião; levanta com força a tua voz, tu, que trazes a boa-nova a Jerusalém, ergue a voz, não temas; dize às cidades de Judá: ‘Eis o vosso Deus, 10eis que o Senhor Deus vem com poder, seu braço tudo domina; eis, com ele, sua conquista, eis à sua frente a vitória. 11Como um pastor, ele apascenta o rebanho, reúne, com a força dos braços, os cordeiros e carrega-os ao colo; ele mesmo tange as ovelhas-mães””."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 84(85)",
+            "refrao": "Mostrai-nos, ó Senhor, vossa bondade e a vossa salvação nos concedei!",
+            "texto": "– Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n– A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n– O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus."
+          }
+        ],
+        "segundaLeitura": [
+          {
+            "referencia": "2Pd 3,8-14",
+            "titulo": "Leitura da segunda carta de São Pedro",
+            "texto": "Uma coisa vós não podeis desconhecer, caríssimos: para o Senhor, um dia é como mil anos e mil anos como um dia. 9O Senhor não tarda a cumprir sua promessa, como pensam alguns, achando que demora. Ele está usando de paciência para convosco, pois não deseja que alguém se perca. Ao contrário, quer que todos venham a converter-se. 10O dia do Senhor chegará como um ladrão, e então os céus acabarão com barulho espantoso; os elementos, devorados pelas chamas, se dissolverão, e a terra será consumida com tudo o que nela se fez. 11Se desse modo tudo se vai desintegrar, qual não deve ser o vosso empenho numa vida santa e piedosa, 12enquanto esperais com anseio a vinda do dia de Deus, quando os céus em chama se vão derreter e os elementos, consumidos pelo fogo, se fundirão? 13O que nós esperamos, de acordo com a sua promessa, são novos céus e uma nova terra, onde habitará a justiça. 14Caríssimos, vivendo nessa esperança, esforçai-vos para que ele vos encontre numa vida pura e sem mancha e em paz."
+          }
+        ],
+        "evangelho": [
+          {
+            "referencia": "Mc 1,1-8",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Marcos",
+            "texto": "1Início do Evangelho de Jesus Cristo, Filho de Deus. 2Está escrito no livro do profeta Isaías: “Eis que envio meu mensageiro à tua frente, para preparar o teu caminho. 3Esta é a voz daquele que grita no deserto: ‘Preparai o caminho do Senhor, endireitai suas estradas!'” 4Foi assim que João Batista apareceu no deserto, pregando um batismo de conversão para o perdão dos pecados. 5Toda a região da Judeia e todos os moradores de Jerusalém iam ao seu encontro. Confessavam os seus pecados e João os batizava no rio Jordão. 6João se vestia com uma pele de camelo e comia gafanhotos e mel do campo. 7E pregava, dizendo: “Depois de mim virá alguém mais forte do que eu. Eu nem sou digno de me abaixar para desamarrar suas sandálias. 8Eu vos batizei com água, mas ele vos batizará com o Espírito Santo”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Povo de Sião, o Senhor vem para salvar as nações; e, na alegria do vosso coração, soará majestosa a sua voz. (Cf. Is 30,19.30)",
+        "comunhao": "Levanta-te, Jerusalém, põe-te no alto e vê: vem a ti a alegria do teu Deus. (Cf. Br 5,5; 4,36)"
       }
     }
   }
