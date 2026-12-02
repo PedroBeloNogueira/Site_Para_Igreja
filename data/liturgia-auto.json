@@ -1,86 +1,6 @@
 {
-  "atualizadoEm": "2026-11-30T22:41:28.352Z",
+  "atualizadoEm": "2026-12-02T07:00:53.422Z",
   "liturgias": {
-    "2026-11-30": {
-      "data": "30/11/2026",
-      "liturgia": "Santo André, Apóstolo, Festa",
-      "cor": "Vermelho",
-      "oracoes": {
-        "coleta": "Senhor, Deus de poder, nós vos suplicamos humildemente que, assim como o apóstolo Santo André foi exímio pregador e guia da vossa Igreja, seja também, junto de vós, nosso constante intercessor. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Possam agradar-vos, ó Deus todo poderoso, estas oferendas que vos apresentamos na festa de Santo André, a fim de que, sendo aceitas por vós, se tornem para nós fonte de vida. Por Cristo, nosso Senhor.",
-        "comunhao": "Fortifique-nos, Senhor, a comunhão do vosso sacramento, para que, a exemplo do apóstolo Santo André, carregando a cruz de Cristo, mereçamos viver com ele na glória do céu. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Rm 10,9-18",
-            "titulo": "Leitura da carta de São Paulo aos Romanos",
-            "texto": "Irmãos, 9se, com tua boca, confessares Jesus como Senhor e, no teu coração, creres que Deus o ressuscitou dos mortos, serás salvo. 10É crendo no coração que se alcança a justiça e é confessando a fé com a boca que se consegue a salvação. 11Pois a Escritura diz: “Todo aquele que nele crer não ficará confundido”. 12Portanto, não importa a diferença entre judeu e grego; todos têm o mesmo Senhor, que é generoso para com todos os que o invocam. 13De fato, todo aquele que invocar o nome do Senhor será salvo. 14Mas como invocá-lo sem antes crer nele? E como crer sem antes ter ouvido falar dele? E como ouvir sem alguém que pregue? 15E como pregar sem ser enviado para isso? Assim é que está escrito: “Quão belos são os pés dos que anunciam o bem”. 16Mas nem todos obedeceram à Boa-nova. Pois Isaías diz: “Senhor, quem acreditou em nossa pregação?” 17Logo, a fé vem da pregação, e a pregação se faz pela palavra de Cristo. 18Então, eu pergunto: será que eles não ouviram? Certamente que ouviram, pois “a voz deles se espalhou por toda a terra, e as suas palavras chegaram aos confins do mundo”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 18(19A)",
-            "refrao": "Seu som ressoa e se espalha em toda a terra.",
-            "texto": "– Os céus proclamam a glória do Senhor, e o firmamento, a obra de suas mãos; o dia ao dia transmite essa mensagem, a noite à noite publica essa notícia.\n– Não são discursos nem frases ou palavras, nem são vozes que possam ser ouvidas; seu som ressoa e se espalha em toda a terra, chega aos confins do universo a sua voz."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 4,18-22",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "Naquele tempo, 18quando Jesus andava à beira do mar da Galileia, viu dois irmãos: Simão, chamado Pedro, e seu irmão André. Estavam lançando a rede ao mar, pois eram pescadores. 19Jesus disse a eles: “Segui-me, e eu farei de vós pescadores de homens”. 20Eles, imediatamente, deixaram as redes e o seguiram. 21Caminhando um pouco mais, Jesus viu outros dois irmãos: Tiago, filho de Zebedeu, e seu irmão João. Estavam na barca com seu pai, Zebedeu, consertando as redes. Jesus os chamou. 22Eles, imediatamente, deixaram a barca e o pai e o seguiram."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Às margens do mar da Galileia, o Senhor viu dois irmãos: Pedro e André, e os chamou, dizendo: Vinde e segui-me, farei de vós pescadores de homens. (Cf. Mt 4, 18-19)",
-        "comunhao": "Disse André a Simão Pedro, seu irmão: Encontramos o Messias, isto é o Cristo. E o conduziu a Jesus. (Cf. Jo 1, 41-42)"
-      }
-    },
-    "2026-12-01": {
-      "data": "01/12/2026",
-      "liturgia": "3ª feira da 1ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Senhor Deus, sede propício às nossas súplicas, e auxiliai-nos em nossa tribulação. Consolados pela presença do vosso Filho que vem, sejamos purificados da antiga culpa. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos suplicamos, Senhor, que, saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 11,1-10",
-            "titulo": "Leitura do livro do profeta Isaías",
-            "texto": "Naquele dia, 1nascerá uma haste do tronco de Jessé e, a partir da raiz, surgirá o rebento de uma flor. 2Sobre ele repousará o Espírito do Senhor: espírito de sabedoria e discernimento, espírito de conselho e fortaleza, espírito de ciência e temor de Deus; 3no temor do Senhor encontra ele seu prazer. Ele não julgará pelas aparências que vê nem decidirá somente por ouvir dizer, 4mas trará justiça para os humildes e uma ordem justa para os homens pacíficos; fustigará a terra com a força da sua palavra e destruirá o mau com o sopro dos lábios. 5Cingirá a cintura com a correia da justiça e as costas com a faixa da fidelidade. 6O lobo e o cordeiro viverão juntos e o leopardo deitar-se-á ao lado do cabrito; o bezerro e o leão comerão juntos e até mesmo uma criança poderá tangê-los. 7A vaca e o urso pastarão lado a lado, enquanto suas crias descansam juntas; o leão comerá palha como o boi; 8a criança de peito vai brincar em cima do buraco da cobra venenosa; e o menino desmamado não temerá pôr a mão na toca da serpente. 9Não haverá danos nem mortes por todo o meu santo monte: a terra estará tão repleta do saber do Senhor quanto as águas que cobrem o mar. 10Naquele dia, a raiz de Jessé se erguerá como um sinal entre os povos; hão de buscá-la as nações, e gloriosa será a sua morada."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 71(72)",
-            "refrao": "Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
-            "texto": "– Dai ao rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n– Nos seus dias, a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!\n– Libertará o indigente que suplica e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará.\n– Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Lc 10,21-24",
-            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
-            "texto": "21Naquele momento, Jesus exultou no Espírito Santo e disse: “Eu te louvo, Pai, Senhor do céu e da terra, porque escondeste essas coisas aos sábios e inteligentes e as revelaste aos pequeninos. Sim, Pai, porque assim foi do teu agrado. 22Tudo me foi entregue pelo meu Pai. Ninguém conhece quem é o Filho, a não ser o Pai; e ninguém conhece quem é o Pai, a não ser o Filho e aquele a quem o Filho o quiser revelar”. 23Jesus voltou-se para os discípulos e disse-lhes em particular: “Felizes os olhos que veem o que vós vedes! 24Pois eu vos digo que muitos profetas e reis quiseram ver o que estais vendo e não puderam ver; quiseram ouvir o que estais ouvindo e não puderam ouvir”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Eis que o Senhor virá e com ele todos os seus santos, e naquele dia brilhará uma grande luz. (Cf. Zc 14,5.7)",
-        "comunhao": "O Senhor, justo juiz, dará a coroa da justiça aos que esperam com amor a sua vinda. (Cf. 2Tm 4,8)"
-      }
-    },
     "2026-12-02": {
       "data": "02/12/2026",
       "liturgia": "4ª feira da 1ª Semana do Advento",
@@ -285,6 +205,92 @@
       "antifonas": {
         "entrada": "Povo de Sião, o Senhor vem para salvar as nações; e, na alegria do vosso coração, soará majestosa a sua voz. (Cf. Is 30,19.30)",
         "comunhao": "Levanta-te, Jerusalém, põe-te no alto e vê: vem a ti a alegria do teu Deus. (Cf. Br 5,5; 4,36)"
+      }
+    },
+    "2026-12-07": {
+      "data": "07/12/2026",
+      "liturgia": "Santo Ambrósio, bispo e doutor da Igreja, Memória",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, que fizestes o bispo santo Ambrósio doutor da fé católica e exemplo de fortaleza apostólica, despertai na vossa Igreja homens segundo o vosso coração, que a governem com firmeza e sabedoria. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Celebrando os divinos mistérios, nós vos pedimos, Senhor, que o Espírito Santo infunda em nós aquela luz da fé para difundir sempre a vossa glória. Por Cristo, nosso Senhor.",
+        "comunhao": "Reconfortados com a força deste sacramento, fazei-nos progredir de tal modo nos ensinamentos de Santo Ambrósio que, percorrendo corajosamente os vossos caminhos, nos preparemos para a alegria do eterno convívio. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 35,1-10",
+            "titulo": "Leitura do livro do profeta Isaías",
+            "texto": "Alegre-se a terra que era deserta e intransitável, exulte a solidão e floresça como um lírio. 2Germine e exulte de alegria e louvores. Foi-lhe dada a glória do Líbano, o esplendor do Carmelo e de Saron; seus habitantes verão a glória do Senhor, a majestade do nosso Deus. 3Fortalecei as mãos enfraquecidas e firmai os joelhos debilitados. 4Dizei às pessoas deprimidas: “Criai ânimo, não tenhais medo! Vede, é vosso Deus, é a vingança que vem, é a recompensa de Deus; é ele que vem para vos salvar”. 5Então se abrirão os olhos dos cegos e se descerrarão os ouvidos dos surdos. 6O coxo saltará como um cervo e se desatará a língua dos mudos, assim como brotarão águas no deserto e jorrarão torrentes no ermo. 7A terra árida se transformará em lago, e a região sedenta, em fontes de água; nas cavernas onde viviam dragões crescerá o caniço e o junco. 8Ali haverá uma vereda e um caminho; o caminho se chamará estrada santa: por ela não passará o impuro, mas será uma estrada reta em que até os débeis não se perderão. 9Ali não existem leões, não andam por ela animais depredadores, nem mesmo aparecem lá; os que forem libertados poderão percorrê-la, 10os que o Senhor salvou voltarão para casa. Eles virão a Sião cantando louvores, com infinita alegria brilhando em seus rostos: cheios de gozo e contentamento, não mais conhecerão a dor e o pranto”."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 84(85)",
+            "refrao": "Eis que vem o nosso Deus! Ele vem para salvar.",
+            "texto": "– Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n– A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n– O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente, e a salvação há de seguir os passos seus."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 5,17-26",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "texto": "17Um dia Jesus estava ensinando. À sua volta estavam sentados fariseus e doutores da Lei, vindos de todas as aldeias da Galileia, da Judeia e de Jerusalém. E a virtude do Senhor o levava a curar. 18Uns homens traziam um paralítico num leito e procuravam fazê-lo entrar para apresentá-lo. 19Mas, não achando por onde introduzi-lo devido à multidão, subiram ao telhado e, por entre as telhas, o desceram com o leito no meio da assembleia, diante de Jesus. 20Vendo-lhes a fé, ele disse: “Homem, teus pecados estão perdoados”. 21Os escribas e fariseus começaram a murmurar, dizendo: “Quem é este que assim blasfema? Quem pode perdoar os pecados senão Deus?” 22Conhecendo-lhes os pensamentos, Jesus respondeu, dizendo: “Por que murmurais em vossos corações? 23O que é mais fácil, dizer: ‘Teus pecados estão perdoados’ou dizer: ‘Levanta-te e anda’? 24Pois, para que saibais que o Filho do Homem tem na terra poder de perdoar os pecados – disse ao paralítico -, eu te digo: levanta-te, pega o leito e vai para casa”. 25Imediatamente, diante deles, ele se levantou, tomou o leito e foi para casa, louvando a Deus. 26Todos ficaram fora de si, glorificavam a Deus e, cheios de temor, diziam: “Hoje vimos coisas maravilhosas!”"
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "No meio da Igreja o Senhor abriu os seus lábios, encheu-o com o espírito de sabedoria e inteligência e o revestiu com um manto de glória. (Cf. Eclo 15, 5)",
+        "comunhao": "Quem medita dia e noite na lei do Senhor dará seu fruto no devido tempo. (Cf. Sl 1, 2-3)"
+      }
+    },
+    "2026-12-08": {
+      "data": "08/12/2026",
+      "liturgia": "Imaculada Conceição da Bem-aventurada Virgem Maria, Solenidade",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, pela Imaculada Conceição da Virgem Maria, preparastes para o vosso Filho uma digna habitação e a preservastes de toda mancha de pecado em previsão da morte salvadora de Cristo; concedei-nos chegar até vós purificados também de toda culpa por sua materna intercessão. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Senhor, dignai-vos aceitar o sacrifício de salvação que vos oferecemos na Solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria; assim como proclamamos que ela, por vossa graça, foi preservada de toda mancha de pecado, sejamos também nós, por sua intercessão, libertos de toda culpa. Por Cristo, nosso Senhor.",
+        "comunhao": "Senhor nosso Deus, o sacramento que recebemos cure em nós as feridas daquela culpa, da qual preservastes de modo singular a concepção imaculada da Bem-aventurada Virgem Maria. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Gn 3,9-15.20",
+            "titulo": "Leitura do livro do Gênesis",
+            "texto": "O Senhor Deus chamou Adão, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim e fiquei com medo, porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore de cujo fruto te proibi comer?” 12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”. 13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me, e eu comi”. 14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça, e tu lhe ferirás o calcanhar”. 20E Adão chamou à sua mulher Eva, porque ela é a mãe de todos os viventes."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 97(98)",
+            "refrao": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
+            "texto": "– Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n– O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n– Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!"
+          }
+        ],
+        "segundaLeitura": [
+          {
+            "referencia": "Ef 1,3-6.11-12",
+            "titulo": "Leitura da carta de São Paulo aos Efésios",
+            "texto": "Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu bem-amado. 11Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo."
+          }
+        ],
+        "evangelho": [
+          {
+            "referencia": "Lc 1,26-38",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "texto": "Naquele tempo, 26no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi, e o nome da virgem era Maria. 28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”. 34Maria perguntou ao anjo: “Como acontecerá isso se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus, ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias. (Cf. Is 61, 10)",
+        "comunhao": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque de vós nasceu o Sol da Justiça, o Cristo, nosso Deus."
       }
     }
   }
