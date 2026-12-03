@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-02T07:00:53.422Z",
+  "atualizadoEm": "2026-12-03T11:43:00.426Z",
   "liturgias": {
-    "2026-12-02": {
-      "data": "02/12/2026",
-      "liturgia": "4ª feira da 1ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Senhor Deus, preparai os nossos corações com a vossa força, para que o vosso Filho, o Cristo que vem, nos encontre dignos do banquete da vida eterna e mereçamos receber o alimento celeste, por ele mesmo servido. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
-        "comunhao": "Imploramos, Senhor, vossa clemência para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 25, 6-10a",
-            "titulo": "Leitura do Livro do Profeta Isaías",
-            "texto": "Naquele dia, 6o Senhor dos exércitos dará neste monte, para todos os povos, um banquete de ricas iguarias, regado com vinho puro, servido de pratos deliciosos e dos mais finos vinhos. 7Ele removerá, neste monte, a ponta da cadeia que ligava todos os povos, a teia em que tinha envolvido todas as nações. 8O Senhor Deus eliminará para sempre a morte e enxugará as lágrimas de todas as faces e acabará com a desonra do seu povo em toda a terra; o Senhor o disse. 9Naquele dia, se dirá: “Este é o nosso Deus, esperamos nele, até que nos salvou; este é o Senhor, nele temos confiado: vamos alegrar-nos e exultar por nos ter salvo”. 10aE a mão do Senhor repousará sobre este monte."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 22(23)",
-            "refrao": "Na casa do Senhor habitarei pelos tempos infinitos.",
-            "texto": "— O Senhor é o pastor que me conduz; não me falta coisa alguma. Pelos prados e campinas verdejantes ele me leva a descansar. Para as águas repousantes me encaminha, e restaura as minhas forças.\n— Ele me guia no caminho mais seguro, pela honra do seu nome. Mesmo que eu passe pelo vale tenebroso, nenhum mal eu temerei. Estais comigo com bastão e com cajado, eles me dão a segurança!\n— Preparais à minha frente uma mesa, bem à vista do inimigo; com óleo vós ungis minha cabeça e o meu cálice transborda.\n— Felicidade e todo bem hão de seguir-me, por toda a minha vida; e, na casa do Senhor, habitarei pelos tempos infinitos"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 15, 29-37",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-            "texto": "Naquele tempo, 29Jesus foi para as margens do mar da Galileia, subiu a montanha, e sentou-se. 30Numerosas multidões aproximaram-se dele, levando consigo coxos, aleijados, cegos, mudos, e muitos outros doentes. Então os colocaram aos pés de Jesus. E ele os curou. 31O povo ficou admirado, quando viu os mudos falando, os aleijados sendo curados, os coxos andando e os cegos enxergando. E glorificaram o Deus de Israel.32Jesus chamou seus discípulos e disse: “Tenho compaixão da multidão, porque já faz três dias que está comigo, e nada tem para comer. Não quero mandá-los embora com fome, para que não desmaiem pelo caminho”.33Os discípulos disseram: “Onde vamos buscar, neste deserto, tantos pães para saciar tão grande multidão?” 34Jesus perguntou: “Quantos pães tendes?” Eles responderam: “Sete, e alguns peixinhos”. 35E Jesus mandou que a multidão se sentasse pelo chão. 36Depois pegou os sete pães e os peixes, deu graças, partiu-os, e os dava aos discípulos, e os discípulos, às multidões. 37Todos comeram, e ficaram satisfeitos; e encheram sete cestos com os pedaços que sobraram."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "O Senhor vai chegar e não tardará: há de iluminar o que as trevas ocultam e se manifestará a todos os povos. (Cf. Hab 2, 3; 1Cor 4, 5)",
-        "comunhao": "Eis que vem o Senhor com seu poder e iluminará os olhos de seus servos. (Cf. Is 40,10; 35,5)"
-      }
-    },
     "2026-12-03": {
       "data": "03/12/2026",
       "liturgia": "São Francisco Xavier, presbítero, Memória",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus, ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias. (Cf. Is 61, 10)",
         "comunhao": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque de vós nasceu o Sol da Justiça, o Cristo, nosso Deus."
+      }
+    },
+    "2026-12-09": {
+      "data": "09/12/2026",
+      "liturgia": "4ª feira da 2ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Ó Deus todo-poderoso, que nos mandais preparar o caminho para o Cristo Senhor, fazei que, confortados pela presença do divino médico, nenhuma fraqueza possa abater-nos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
+        "comunhao": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 40,25-31",
+            "titulo": "Leitura do livro do profeta Isaías",
+            "texto": "″Com quem haveis de me comparar, e a quem seria eu igual?”, fala o Santo. 26Levantai os olhos para o alto e vede: quem criou tudo isso? Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus, que nenhuma delas falta à chamada. 27Então, por que dizes, Jacó, e por que falas, Israel: “Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus”? 28Acaso ignoras ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria; 29ele dá coragem ao desvalido e aumenta o vigor do mais fraco. 30Cansam-se as crianças e param, os jovens tropeçam e caem, 31mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 102(103)",
+            "refrao": "Bendize, ó minha alma, ao Senhor.",
+            "texto": "– Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\n– Pois ele te perdoa toda culpa e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\n– O Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas nem nos pune em proporção às nossas culpas."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 11,28-30",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "texto": "Naquele tempo, tomou Jesus a palavra e disse: 28″Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "O Senhor vai chegar e não tardará: há de iluminar o que as trevas ocultam e se manifestará a todos os povos. (Cf. Hab 2, 3; 1Cor 4, 5)",
+        "comunhao": "Eis que vem o Senhor com seu poder e iluminará os olhos de seus servos. (Cf. Is 40, 10; 34, 5)"
       }
     }
   }
