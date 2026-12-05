@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-04T18:06:06.6262613+00:00",
+  "atualizadoEm": "2026-12-05T02:56:14.1725173+00:00",
   "noticias": [
+    {
+      "titulo": "Cárceres, simpósio da Caritas de Roma: da cultura da rejeição à cultura do cuidado",
+      "resumo": "O cardeal vigário para a Diocese de Roma, Baldo Reina, abriu o simpósio “Cuida dele!” — organizado pela Pastoral Carcerária da Caritas diocesana — no Pontifício Seminário Maior Romano",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/simposio-pastoral-carceraria-caritas-diocese-de-roma-pe-bonaiuto.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2023/08/03/Trastevere_-_Regina_Coeli_alla_Lungara_1040154.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-04T18:10:00.0000000+00:00"
+    },
     {
       "titulo": "Emergência climática na Faixa de Gaza coloca 2 milhões de pessoas deslocadas em risco",
       "resumo": "Chuvas torrenciais continuam a castigar a Faixa de Gaza, representando uma grave ameaça para uma população que já enfrenta uma crise humanitária desesperadora. As Nações Unidas pediram uma resposta imediata e mais eficaz para auxiliar os civis.…",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/empresario-argentino-enrique-shaw-beatificado-abril.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/gennaio/14/01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-04T15:50:00.0000000+00:00"
-    },
-    {
-      "titulo": "Armas nucleares: assinada declaração inter-religiosa para “escolher a vida”",
-      "resumo": "Setenta organizações eclesiais e religiosas, da Comunidade de Santo Egídio ao Conselho Mundial de Igrejas, assinam o documento “Choose Life” (Escolha a Vida) durante a Conferência da ONU sobre o Tratado de Proibição das Armas Nucleares. São seis os apelos…",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/hiroshima-cem-anos-depois-ultima-bomba.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/08/05/11/1785923398096.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-04T15:38:00.0000000+00:00"
     }
   ]
 }
