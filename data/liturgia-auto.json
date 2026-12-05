@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-05T02:56:08.740Z",
+  "atualizadoEm": "2026-12-05T18:07:36.156Z",
   "liturgias": {
-    "2026-12-04": {
-      "data": "04/12/2026",
-      "liturgia": "6ª feira da 1ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Despertai, Senhor, vosso poder e vinde, para que vossa proteção afaste os perigos a que nossos pecados nos expõem e a vossa salvação nos liberte. Vós que sois Deus, e viveis e reinais com o Pai, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos suplicamos, Senhor, que saciados com o alimento espiritual, nós vos suplicamos, ó Deus, que, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 29, 17-24",
-            "titulo": "Leitura do Livro do Profeta Isaías",
-            "texto": "Assim fala o Senhor Deus: 17Dentro de pouco tempo, não se transformará o Líbano em jardim? E não poderá o jardim tornar-se floresta? 18Naquele dia, os surdos ouvirão as palavras do livro e os olhos dos cegos verão, no meio das trevas e das sombras. 19Os humildes aumentarão sua alegria no Senhor, e os mais pobres dos homens se rejubilarão no Santo de Israel; 20fracassou o prepotente, desapareceu o trapaceiro, e sucumbiram todos os malfeitores precoces, 21os que faziam os outros pecar por palavras, e armavam ciladas ao juiz à porta da cidade e atacavam o justo com palavras falsas. 22Isto diz o Senhor à casa de Jacó, ele que libertou Abraão: “Agora, Jacó não mais terá que envergonhar-se nem seu rosto terá que enrubescer; 23quando contemplarem as obras de minhas mãos, hão de honrar meu nome no meio do povo, honrarão o Santo de Jacó, e temerão o Deus de Israel; 24os homens de espírito inconstante conseguirão sabedoria e os maldizentes concordarão em aprender”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 26(27)",
-            "refrao": "O Senhor é minha luz e salvação.",
-            "texto": "— O Senhor é minha luz e salvação; de quem eu terei medo? O Senhor é a proteção da minha vida; perante quem eu tremerei? \n— Ao Senhor eu peço apenas uma coisa, e é só isto que eu desejo: habitar no santuário do Senhor por toda a minha vida; saborear a suavidade do Senhor e contemplá-lo no seu templo. \n— Sei que a bondade do Senhor eu hei de ver na terra dos viventes. Espera no Senhor e tem coragem, espera no Senhor!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 9, 27-31",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-            "texto": "Naquele tempo, 27partindo Jesus, dois cegos o seguiram, gritando: “Tem piedade de nós, filho de Davi!” 28Quando Jesus entrou em casa, os cegos se aproximaram dele. Então Jesus perguntou-lhes: “Vós acreditais que eu posso fazer isso?”Eles responderam: “Sim, Senhor”. 29Então Jesus tocou nos olhos deles, dizendo: “Faça-se conforme a vossa fé”. 30E os olhos deles se abriram. Jesus os advertiu severamente: “Tomai cuidado para que ninguém fique sabendo”. 31Mas eles saíram, e espalharam sua fama por toda aquela região."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "O Senhor descerá com esplendor, para visitar o seu povo na paz e comunicar-lhe a vida eterna.",
-        "comunhao": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso. (Cf. Fl 3, 20-21)"
-      }
-    },
     "2026-12-05": {
       "data": "05/12/2026",
       "liturgia": "Sábado da 1ª Semana do Advento",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "Estais perto, Senhor, e todos os vossos caminhos são verdade. Desde sempre conheci vossa palavra porque existis eternamente. (Cf. Sl 118,151-152)",
         "comunhao": "Vivamos neste mundo com justiça e piedade, aguardando a feliz esperança e o advento da glória do grande Deus. (Cf. Tt 2,12 13)"
+      }
+    },
+    "2026-12-11": {
+      "data": "11/12/2026",
+      "liturgia": "6ª feira da 2ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "O Deus todo-poderoso, dai ao vosso povo esperar com plena vigilância a vinda do vosso Filho Unigênito, e, assim como ensinou o autor da nossa salvação, possamos correr vigilantes a seu encontro com lâmpadas acesas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos suplicamos, Senhor, que, saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 48,17-19",
+            "titulo": "Leitura do livro do profeta Isaías",
+            "texto": "Isto diz o Senhor, o teu libertador, o santo de Israel: “Eu, o Senhor teu Deus, te ensino coisas úteis, te conduzo pelo caminho em que andas. 18Ah, se tivesses observado os meus mandamentos! Tua paz teria sido como um rio e tua justiça como as ondas do mar; 19tua descendência seria como a areia do mar e os filhos do teu ventre como os grãos de areia; este nome não teria desaparecido nem teria sido cancelado de minha presença”."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 1",
+            "refrao": "Senhor, quem vos seguir terá a luz da vida.",
+            "texto": "– Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados nem junto aos zombadores vai sentar-se; mas encontra seu prazer na Lei de Deus e a medita, dia e noite, sem cessar.\n– Eis que ele é semelhante a uma árvore que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar.\n– Mas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 11,16-19",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "texto": "Naquele tempo, disse Jesus às multidões: 16“Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17‘Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!’ 18Veio João, que não come nem bebe, e dizem: ‘Ele está com um demônio’. 19Veio o Filho do Homem, que come e bebe, e dizem: ‘É um comilão e beberrão, amigo de cobradores de impostos e de pecadores’. Mas a sabedoria foi reconhecida com base em suas obras”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "O Senhor descerá com esplendor para visitar o seu povo na paz e comunicar-lhe a vida eterna.",
+        "comunhao": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso. (Cf. Fl 3.20-21)"
       }
     }
   }
