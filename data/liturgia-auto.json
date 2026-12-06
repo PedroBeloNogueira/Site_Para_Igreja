@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-06T02:24:59.217Z",
+  "atualizadoEm": "2026-12-06T17:57:51.858Z",
   "liturgias": {
-    "2026-12-05": {
-      "data": "05/12/2026",
-      "liturgia": "Sábado da 1ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ó Deus, que enviastes a este mundo o vosso Unigênito para libertar a humanidade da antiga escravidão, concedei, aos que esperamos com devoção a sua vinda, alcançar o prêmio da verdadeira liberdade. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
-        "comunhao": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 30, 19-21. 23-26",
-            "titulo": "Leitura do Livro do Profeta Isaías",
-            "texto": "Assim fala o Senhor, o Santo de Israel: 19“Povo de Sião, que habitas em Jerusalém, não terás motivo algum para chorar: ele se comoverá à voz do teu clamor; logo que te ouvir, ele atenderá. 20O Senhor decerto dará a todos o pão da angústia e a água da aflição, não se apartará mais de ti o teu mestre; teus olhos poderão vê-lo 21e teus ouvidos poderão ouvir a palavra de aviso atrás de ti: o caminho é este para todos, segui por ele, sem desviar-vos à direita ou à esquerda. 23Ele te dará chuva para a semente que tiveres semeado na terra, e o fruto da terra será abundante e rico; nesse dia, o teu rebanho pastará em vastas pastagens, 24teus bois e os animais que lavram a terra comerão forragem salgada, limpa com pá e peneira. 25Haverá em toda montanha alta e em toda colina elevada arroios de água corrente, num dia em que muitos serão mortos com o desabamento de seus torreões. 26A lua brilhará como a luz do sol e o sol brilhará sete vezes mais, como a luz de sete dias, no dia em que o Senhor curar a ferida de seu povo e fizer sarar a lesão de sua chaga”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 146(147A)",
-            "refrao": "Felizes são aqueles que esperam no Senhor!",
-            "texto": "— Louvai o Senhor Deus, porque ele é bom, cantai ao nosso Deus, porque é suave: ele é digno de louvor, ele o merece! O Senhor reconstruiu Jerusalém, e os dispersos de Israel juntou de novo; \n— ele conforta os corações despedaçados, ele enfaixa suas feridas e as cura; fixa o número de todas as estrelas e chama a cada uma por seu nome. \n— É grande e onipotente o nosso Deus, seu saber não tem medida nem limites. O Senhor Deus é o amparo dos humildes, mas dobra até o chão os que são ímpios."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 9, 35–10, 1. 6-8",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-            "texto": "Naquele tempo, 35Jesus percorria todas as cidades e povoados, ensinando em suas sinagogas, pregando o evangelho do Reino, e curando todo tipo de doença e enfermidade.36Vendo Jesus as multidões, compadeceu-se delas, porque estavam cansadas e abatidas, como ovelhas que não têm pastor. Então disse a seus discípulos: 37“A Messe é grande, mas os trabalhadores são poucos. 38Pedi pois ao dono da messe que envie trabalhadores para a sua colheita!”10, 1E, chamando os seus doze discípulos deu-lhes poder para expulsarem os espíritos maus e para curarem todo tipo de doença e enfermidade.Enviou-os com as seguintes recomendações: 6“Ide, antes, às ovelhas perdidas da casa de Israel! 7Em vosso caminho, anunciai: ‘O Reino dos Céus está próximo’. 8Curai os doentes, ressuscitai os mortos, purificai os leprosos, expulsai os demônios. De graça recebestes, de graça deveis dar!”"
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Vinde, Senhor, que estais sentado acima dos querubins; mostrai-nos a vossa face, e seremos salvos. (Cf. Sl 79,4 2)",
-        "comunhao": "Eis que venho logo, diz o Senhor, e trago comigo a recompensa; darei a cada um segundo as suas obras. (Cf. Ap 22,12)"
-      }
-    },
     "2026-12-06": {
       "data": "06/12/2026",
       "liturgia": "2º Domingo do Advento",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "O Senhor descerá com esplendor para visitar o seu povo na paz e comunicar-lhe a vida eterna.",
         "comunhao": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso. (Cf. Fl 3.20-21)"
+      }
+    },
+    "2026-12-12": {
+      "data": "12/12/2026",
+      "liturgia": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América, Festa",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, que nos destes a Santa Virgem de Guadalupe para amparar-nos como mãe solícita, concedei aos povos da América Latina, que se alegram com sua proteção, crescer constantemente na fé e alcançar o desejado progresso no caminho da justiça e da paz. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Senhor, o mesmo Espírito Santo, que com seu poder fecundou o seio de Maria, santifique estas oferendas, colocadas sobre o vosso altar. Por Cristo, nosso Senhor.",
+        "comunhao": "Senhor nosso Deus, a comunhão nos vossos mistérios manifeste sempre em nós a vossa misericórdia e nos salve pela encarnação do vosso Filho, cuja Mãe agora festejamos, cheios de fé e devoção. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Gl 4, 4-7",
+            "titulo": "Leitura da Carta de São Paulo aos Gálatas",
+            "texto": "Irmãos, 4quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei, 5a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva. 6E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá – ó Pai! 7Assim, já não és mais escravo, mas filho; e se és filho, és também herdeiro: tudo isso, por graça de Deus."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 95",
+            "refrao": "Manifestai a sua glória entre as nações.",
+            "texto": "— Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu Santo nome. \n— Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações, e entre os povos do universo seus prodígios! \n— Publicai entre as nações: “Reina o Senhor! Ele firmou o universo inabalável, e os povos ele julga com justiça”."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 1, 39-47",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+            "texto": "Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”. 46Então Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu Salvador”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Alegremo-nos todos no Senhor, celebrando este dia festivo em honra de Nossa Senhora de Guadalupe; os anjos se alegram conosco e dão glória ao Filho de Deus.",
+        "comunhao": "A virgem conceberá e dará à luz um filho; e ele será chamado Emanuel, Deus-conosco. (Cf. Is 7, 14)"
       }
     }
   }
