@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-05T18:07:40.2509359+00:00",
+  "atualizadoEm": "2026-12-06T02:25:04.3081635+00:00",
   "noticias": [
+    {
+      "titulo": "O Papa: a beleza não faz classificações, se oferece a todos na mesma medida",
+      "resumo": "\"Este concerto é um presente, um sinal concreto de solidariedade e, portanto, um testemunho da beleza do Natal, que é gratuita como a comunhão que ela pode gerar\", disse o Papa no final do Concerto com os Pobres na Sala Paulo VI, convidando cada uma…",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-concerto-pobres-beleza-oferece-todos-verbo-encarnado.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-concerto-con-i-poveri/1796495234898.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-05T18:30:00.0000000+00:00"
+    },
     {
       "titulo": "Em Taubaté, Casa de Saúde Nossa Senhora dos Raros inaugura nova unidade",
       "resumo": "Instituição fundada pelo padre Márlon Múcio completa três anos, ultrapassa 4,9 mil atendimentos gratuitos e recebe pacientes de todo o Brasil e do exterior. Programação comemorativa será realizada nos dias 7 e 8 de dezembro.",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-audiencia-concerto-pobres-musica-necessitados.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/05/2026-12-05-promotori-e-artisti-del-concerto-con-i-poveri-/1796469423053.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-05T12:08:00.0000000+00:00"
-    },
-    {
-      "titulo": "Mario Pinto de Andrade e a Cultura como essência operativa da libertação",
-      "resumo": "Em 2028 ocorrerá o Centenário de Nascimento de Mário Pinto de Andrade, figura maior da história cultural e política de Angola e do pan-africanismo; ocasião para enaltecer o seu pensamento e o transmitir às novas gerações. É nesta senda que se inscreve o…",
-      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/mario-pinto-andrade-cultura-essencia-operativa-libertacao.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/03/senza-titolo-1-recuperato.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-05T10:39:00.0000000+00:00"
     }
   ]
 }
