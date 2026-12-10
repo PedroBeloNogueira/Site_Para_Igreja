@@ -1,52 +1,6 @@
 {
-  "atualizadoEm": "2026-12-08T21:26:30.914Z",
+  "atualizadoEm": "2026-12-10T00:10:41.441Z",
   "liturgias": {
-    "2026-12-08": {
-      "data": "08/12/2026",
-      "liturgia": "Imaculada Conceição da Bem-aventurada Virgem Maria, Solenidade",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Ó Deus, pela Imaculada Conceição da Virgem Maria, preparastes para o vosso Filho uma digna habitação e a preservastes de toda mancha de pecado em previsão da morte salvadora de Cristo; concedei-nos chegar até vós purificados também de toda culpa por sua materna intercessão. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Senhor, dignai-vos aceitar o sacrifício de salvação que vos oferecemos na Solenidade da Imaculada Conceição da Bem-aventurada Virgem Maria; assim como proclamamos que ela, por vossa graça, foi preservada de toda mancha de pecado, sejamos também nós, por sua intercessão, libertos de toda culpa. Por Cristo, nosso Senhor.",
-        "comunhao": "Senhor nosso Deus, o sacramento que recebemos cure em nós as feridas daquela culpa, da qual preservastes de modo singular a concepção imaculada da Bem-aventurada Virgem Maria. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Gn 3,9-15.20",
-            "titulo": "Leitura do livro do Gênesis",
-            "texto": "O Senhor Deus chamou Adão, dizendo: “Onde estás?” 10E ele respondeu: “Ouvi tua voz no jardim e fiquei com medo, porque estava nu; e me escondi”. 11Disse-lhe o Senhor Deus: “E quem te disse que estavas nu? Então comeste da árvore de cujo fruto te proibi comer?” 12Adão disse: “A mulher que tu me deste por companheira, foi ela que me deu do fruto da árvore, e eu comi”. 13Disse o Senhor Deus à mulher: “Por que fizeste isso?” E a mulher respondeu: “A serpente enganou-me, e eu comi”. 14Então o Senhor Deus disse à serpente: “Porque fizeste isso, serás maldita entre todos os animais domésticos e todos os animais selvagens! Rastejarás sobre o ventre e comerás pó todos os dias da tua vida! 15Porei inimizade entre ti e a mulher, entre a tua descendência e a dela. Esta te ferirá a cabeça, e tu lhe ferirás o calcanhar”. 20E Adão chamou à sua mulher Eva, porque ela é a mãe de todos os viventes."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 97(98)",
-            "refrao": "Cantai ao Senhor Deus um canto novo, porque ele fez prodígios!",
-            "texto": "– Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n– O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n– Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!"
-          }
-        ],
-        "segundaLeitura": [
-          {
-            "referencia": "Ef 1,3-6.11-12",
-            "titulo": "Leitura da carta de São Paulo aos Efésios",
-            "texto": "Bendito seja Deus, Pai de nosso Senhor Jesus Cristo. Ele nos abençoou com toda a bênção do seu Espírito em virtude de nossa união com Cristo, no céu. 4Em Cristo, ele nos escolheu, antes da fundação do mundo, para que sejamos santos e irrepreensíveis sob o seu olhar, no amor. 5Ele nos predestinou para sermos seus filhos adotivos por intermédio de Jesus Cristo, conforme a decisão da sua vontade, 6para o louvor da sua glória e da graça com que ele nos cumulou no seu bem-amado. 11Nele também nós recebemos a nossa parte. Segundo o projeto daquele que conduz tudo conforme a decisão de sua vontade, nós fomos predestinados 12a sermos, para o louvor de sua glória, os que de antemão colocaram a sua esperança em Cristo."
-          }
-        ],
-        "evangelho": [
-          {
-            "referencia": "Lc 1,26-38",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-            "texto": "Naquele tempo, 26no sexto mês, o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi, e o nome da virgem era Maria. 28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”. 34Maria perguntou ao anjo: “Como acontecerá isso se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Exulto de alegria no Senhor e minha alma regozija-se em meu Deus, ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como uma noiva com suas joias. (Cf. Is 61, 10)",
-        "comunhao": "Coisas gloriosas dizem de vós, ó Virgem Maria, porque de vós nasceu o Sol da Justiça, o Cristo, nosso Deus."
-      }
-    },
     "2026-12-09": {
       "data": "09/12/2026",
       "liturgia": "4ª feira da 2ª Semana do Advento",
@@ -291,6 +245,46 @@
       "antifonas": {
         "entrada": "Quanto a mim, que eu me glorie somente da cruz do Senhor nosso, Jesus Cristo. Por ele, o mundo está crucificado para mim, como eu estou crucificado para o mundo. (Gl 6, 14)",
         "comunhao": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor. (Cf. Mt 16, 24)"
+      }
+    },
+    "2026-12-15": {
+      "data": "15/12/2026",
+      "liturgia": "3ª feira da 3ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Ó Deus, que por meio do vosso Unigênito nos tornastes nova criatura, considerai a obra da vossa misericórdia e purificai-nos da smanchas da antiga culpa no advento do vosso Filho. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos,socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos suplicamos, Senhor, que, saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Sf 3,1-2.9-13",
+            "titulo": "Leitura da profecia de Sofonias",
+            "texto": "Assim fala o Senhor: 1“Ai de ti, rebelde e desonrada, cidade desumana. 2Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor nem se aproximou de seu Deus. 9Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços. 10Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas. 11Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias. 12E deixarei entre vós um punhado de homens humildes e pobres”. E no nome do Senhor porá sua esperança o resto de Israel. 13Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 33(34)",
+            "refrao": "Este infeliz gritou a Deus e foi ouvido.",
+            "texto": "– Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n– Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus e foi ouvido, e o Senhor o libertou de toda angústia.\n– Mas ele volta a sua face contra os maus, para da terra apagar sua lembrança. Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta.\n– Do coração atribulado ele está perto e conforta os de espírito abatido. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 21,28-32",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "texto": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e aos anciãos do povo: 28“Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: ‘Filho, vai trabalhar hoje na vinha!’ 29O filho respondeu: ‘Não quero’. Mas depois mudou de opinião e foi. 30O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: ‘Sim, senhor, eu vou’. Mas não foi. 31Qual dos dois fez a vontade do pai?” Os sumos sacerdotes e os anciãos do povo responderam: “O primeiro”. Então Jesus lhes disse: “Em verdade vos digo que os publicanos e as prostitutas vos precedem no Reino de Deus. 32Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Eis que o Senhor virá e com ele todos os seus santos, e naquele dia brilhará uma grande luz. (Cf. Zc 14,5.7)",
+        "comunhao": "O Senhor, justo juiz, dará a coroa da justiça aos que esperam com amor a sua vinda. (Cf. 2Tm 4,8)"
       }
     }
   }
