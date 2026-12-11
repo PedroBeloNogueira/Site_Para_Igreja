@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-10T00:10:41.441Z",
+  "atualizadoEm": "2026-12-11T02:42:59.119Z",
   "liturgias": {
-    "2026-12-09": {
-      "data": "09/12/2026",
-      "liturgia": "4ª feira da 2ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ó Deus todo-poderoso, que nos mandais preparar o caminho para o Cristo Senhor, fazei que, confortados pela presença do divino médico, nenhuma fraqueza possa abater-nos. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
-        "comunhao": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 40,25-31",
-            "titulo": "Leitura do livro do profeta Isaías",
-            "texto": "″Com quem haveis de me comparar, e a quem seria eu igual?”, fala o Santo. 26Levantai os olhos para o alto e vede: quem criou tudo isso? Aquele que expressa em números o exército das estrelas e a cada uma chama pelo nome: tal é a grandeza e força e poder de Deus, que nenhuma delas falta à chamada. 27Então, por que dizes, Jacó, e por que falas, Israel: “Minha vida ocultou-se da vista do Senhor e meu julgamento escapa ao do meu Deus”? 28Acaso ignoras ou não ouviste? O Senhor é o Deus eterno que criou os confins da terra; ele não falha nem se cansa, insondável é sua sabedoria; 29ele dá coragem ao desvalido e aumenta o vigor do mais fraco. 30Cansam-se as crianças e param, os jovens tropeçam e caem, 31mas os que esperam no Senhor renovam suas forças, criam asas como as águias, correm sem se cansar, caminham sem parar."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 102(103)",
-            "refrao": "Bendize, ó minha alma, ao Senhor.",
-            "texto": "– Bendize, ó minha alma, ao Senhor, e todo o meu ser, seu santo nome! Bendize, ó minha alma, ao Senhor, não te esqueças de nenhum de seus favores!\n– Pois ele te perdoa toda culpa e cura toda a tua enfermidade; da sepultura ele salva a tua vida e te cerca de carinho e compaixão.\n– O Senhor é indulgente, é favorável, é paciente, é bondoso e compassivo. Não nos trata como exigem nossas faltas nem nos pune em proporção às nossas culpas."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 11,28-30",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "Naquele tempo, tomou Jesus a palavra e disse: 28″Vinde a mim todos vós que estais cansados e fatigados sob o peso dos vossos fardos, e eu vos darei descanso. 29Tomai sobre vós o meu jugo e aprendei de mim, porque sou manso e humilde de coração, e vós encontrareis descanso. 30Pois o meu jugo é suave e o meu fardo é leve”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "O Senhor vai chegar e não tardará: há de iluminar o que as trevas ocultam e se manifestará a todos os povos. (Cf. Hab 2, 3; 1Cor 4, 5)",
-        "comunhao": "Eis que vem o Senhor com seu poder e iluminará os olhos de seus servos. (Cf. Is 40, 10; 34, 5)"
-      }
-    },
     "2026-12-10": {
       "data": "10/12/2026",
       "liturgia": "5ª feira da 2ª Semana do Advento",
@@ -285,6 +245,46 @@
       "antifonas": {
         "entrada": "Eis que o Senhor virá e com ele todos os seus santos, e naquele dia brilhará uma grande luz. (Cf. Zc 14,5.7)",
         "comunhao": "O Senhor, justo juiz, dará a coroa da justiça aos que esperam com amor a sua vinda. (Cf. 2Tm 4,8)"
+      }
+    },
+    "2026-12-16": {
+      "data": "16/12/2026",
+      "liturgia": "4ª feira da 3ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Concedei-nos, ó Deus onipotente, que as solenidades do vosso Filho que se aproximam sejam para nós remédio nesta vida e prêmio na vida eterna. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, se realizem em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
+        "comunhao": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 45,6-8.18.21-25",
+            "titulo": "Leitura do livro do profeta Isaías",
+            "texto": "″Eu sou o Senhor, não há outro, 7eu formei a luz e criei as trevas, crio o bem-estar e as condições de mal-estar: sou o Senhor que faço todas estas coisas. 8Céus, deixai cair orvalho das alturas, e que as nuvens façam chover justiça; abra-se a terra e germine a salvação; brote igualmente a justiça: eu, o Senhor, a criei”. 18Isto diz o Senhor que criou os céus, o próprio Deus que fez a terra, a conformou e consolidou; não a criou para ficar vazia, formou-a para ser habitada: “Sou eu o Senhor, e não há outro. 21Acaso não sou eu o Senhor? E não há deus além de mim. Não há um Deus justo e que salve, a não ser eu. 22Povos de todos os confins da terra, voltai-vos para mim e sereis salvos, eu sou Deus e não há outro. 23Juro por mim mesmo: de minha boca sai o que é justo, a palavra que não volta atrás; todo joelho há de dobrar-se para mim, por mim há de jurar toda língua, 24dizendo: Somente no Senhor residem justiça e força”. Comparecerão perante ele, envergonhados, todos os que lhe resistem; 25no Senhor será justificada e glorificada toda a descendência de Israel."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 84(85)",
+            "refrao": "Que os céus lá do alto derramem o orvalho, que chova das nuvens o justo esperado!",
+            "texto": "– Quero ouvir o que o Senhor irá falar: é a paz que ele vai anunciar; a paz para o seu povo e seus amigos, para os que voltam ao Senhor seu coração. Está perto a salvação dos que o temem, e a glória habitará em nossa terra.\n– A verdade e o amor se encontrarão, a justiça e a paz se abraçarão; da terra brotará a fidelidade, e a justiça olhará dos altos céus.\n– O Senhor nos dará tudo o que é bom, e a nossa terra nos dará suas colheitas; a justiça andará na sua frente e a salvação há de seguir os passos seus."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 7,19-23",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "texto": "Naquele tempo, João convocou dois de seus discípulos 19e mandou-os perguntar ao Senhor: “És tu aquele que há de vir, ou devemos esperar outro?” 20Eles foram ter com Jesus e disseram: “João Batista nos mandou a ti para perguntar: ‘És tu aquele que há de vir, ou devemos esperar outro?'” 21Nessa mesma hora, Jesus curou de doenças, enfermidades e espíritos malignos a muitas pessoas e fez muitos cegos recuperarem a vista. 22Então, Jesus lhes respondeu: “Ide contar a João o que vistes e ouvistes: os cegos recuperam a vista, os paralíticos andam, os leprosos são purificados, os surdos ouvem, os mortos ressuscitam e a Boa-nova é anunciada aos pobres. 23E feliz é aquele que não se escandaliza por causa de mim!”"
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "O Senhor vai chegar e não tardará: há de iluminar o que as trevas ocultam e se manifestará a todos os povos. (Cf. Hab 2,3; 1Cor 4,5)",
+        "comunhao": "Eis que vem o Senhor com seu poder e iluminará os olhos de seus servos. (Cf. Is 40,10; 35,5)"
       }
     }
   }
