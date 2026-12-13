@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-12T02:34:06.122Z",
+  "atualizadoEm": "2026-12-13T01:15:36.554Z",
   "liturgias": {
-    "2026-12-11": {
-      "data": "11/12/2026",
-      "liturgia": "6ª feira da 2ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "O Deus todo-poderoso, dai ao vosso povo esperar com plena vigilância a vinda do vosso Filho Unigênito, e, assim como ensinou o autor da nossa salvação, possamos correr vigilantes a seu encontro com lâmpadas acesas. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos, socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos suplicamos, Senhor, que, saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 48,17-19",
-            "titulo": "Leitura do livro do profeta Isaías",
-            "texto": "Isto diz o Senhor, o teu libertador, o santo de Israel: “Eu, o Senhor teu Deus, te ensino coisas úteis, te conduzo pelo caminho em que andas. 18Ah, se tivesses observado os meus mandamentos! Tua paz teria sido como um rio e tua justiça como as ondas do mar; 19tua descendência seria como a areia do mar e os filhos do teu ventre como os grãos de areia; este nome não teria desaparecido nem teria sido cancelado de minha presença”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 1",
-            "refrao": "Senhor, quem vos seguir terá a luz da vida.",
-            "texto": "– Feliz é todo aquele que não anda conforme os conselhos dos perversos; que não entra no caminho dos malvados nem junto aos zombadores vai sentar-se; mas encontra seu prazer na Lei de Deus e a medita, dia e noite, sem cessar.\n– Eis que ele é semelhante a uma árvore que à beira da torrente está plantada; ela sempre dá seus frutos a seu tempo, e jamais as suas folhas vão murchar. Eis que tudo o que ele faz vai prosperar.\n– Mas bem outra é a sorte dos perversos. Ao contrário, são iguais à palha seca espalhada e dispersada pelo vento. Pois Deus vigia o caminho dos eleitos, mas a estrada dos malvados leva à morte."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 11,16-19",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "Naquele tempo, disse Jesus às multidões: 16“Com quem vou comparar esta geração? São como crianças sentadas nas praças, que gritam para os colegas, dizendo: 17‘Tocamos flauta e vós não dançastes. Entoamos lamentações e vós não batestes no peito!’ 18Veio João, que não come nem bebe, e dizem: ‘Ele está com um demônio’. 19Veio o Filho do Homem, que come e bebe, e dizem: ‘É um comilão e beberrão, amigo de cobradores de impostos e de pecadores’. Mas a sabedoria foi reconhecida com base em suas obras”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "O Senhor descerá com esplendor para visitar o seu povo na paz e comunicar-lhe a vida eterna.",
-        "comunhao": "Aguardamos como salvador o Senhor Jesus Cristo. Ele transformará o nosso corpo, humilhado, tornando-o semelhante ao seu corpo glorioso. (Cf. Fl 3.20-21)"
-      }
-    },
     "2026-12-12": {
       "data": "12/12/2026",
       "liturgia": "Bem-aventurada Virgem Maria de Guadalupe, Padroeira principal da América, Festa",
@@ -285,6 +245,46 @@
       "antifonas": {
         "entrada": "Alegrem-se os céus e exulte a terra, porque o Senhor virá e terá compaixão dos pequeninos. (Cf. Is 49,13)",
         "comunhao": "Eis que vem o desejado de todas as nações e a casa do Senhor será repleta de glória. (Cf.Ag2,8 )"
+      }
+    },
+    "2026-12-18": {
+      "data": "18/12/2026",
+      "liturgia": "6ª feira da 3ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Nós vos pedimos, Deus todo-poderoso: concedei, aos que sofremos na antiga escravidão sob o jugo do pecado, sejamos libertados pelo novo nascimento do vosso Filho que esperamos. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
+        "oferendas": "O sacrifício que celebramos em vossa honra nos torne agradáveis a vós, Senhor, para que possamos participar da eternidade do vosso Filho que, ao fazer-se mortal, nos libertou da morte. Ele, que convosco vive e reina para sempre.",
+        "comunhao": "Concedei-nos, Senhor, a vossa misericórdia no meio do vosso templo, para que possamos preparar dignamente a festa da redenção que se aproxima. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Jr 23,5-8",
+            "titulo": "Leitura do livro do profeta Jeremias",
+            "texto": "″Eis que virão dias, diz o Senhor, em que farei nascer um descendente de Davi; reinará como rei e será sábio, fará valer a justiça e a retidão na terra. 6Naqueles dias, Judá será salvo e Israel viverá tranquilo; este é o nome com que o chamarão: ‘Senhor, nossa justiça’. 7Eis que virão dias, diz o Senhor, em que já não se usará jurar ‘pela vida do Senhor que tirou os filhos de Israel do Egito’, 8mas sim ‘pela vida do Senhor que tirou e reconduziu os descendentes da casa de Israel desde o país do norte e todos os outros países para onde os expulsara; eles então irão habitar em sua terra'”."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 71(72)",
+            "refrao": "Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
+            "texto": "– Dai ao rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n– Libertará o indigente que suplica e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz e a vida dos humildes salvará.\n– Bendito seja o Senhor Deus de Israel, porque só ele realiza maravilhas! Bendito seja o seu nome glorioso! Bendito seja eternamente! Amém, amém!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 1,18-24",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
+            "texto": "18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: “José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”. 22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23″Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”. 24Quando acordou, José fez conforme o anjo do Senhor havia mandado e aceitou sua esposa."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Está chegando o nosso Rei, Cristo que João anunciou como Cordeiro que há de vir.",
+        "comunhao": "O seu nome será Emanuel, que significa Deus conosco. (Cf. Mt 1, 23)"
       }
     }
   }
