@@ -1,92 +1,6 @@
 {
-  "atualizadoEm": "2026-12-14T01:04:16.539Z",
+  "atualizadoEm": "2026-12-15T06:47:09.963Z",
   "liturgias": {
-    "2026-12-13": {
-      "data": "13/12/2026",
-      "liturgia": "3º Domingo do Advento",
-      "cor": "Rosa",
-      "oracoes": {
-        "coleta": "Ó Deus que vedes o vosso povo esperando fervoroso o Natal do Senhor, concedei-nos chegar às alegrias da salvação e celebrá-las sempre com intenso júbilo na solene liturgia. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Possamos, Senhor, oferecer-vos sem cessar este nosso sacrifício, para que, ao celebrarmos o sacramento que nos destes, realizem-se em nós as maravilhas da salvação. Por Cristo, nosso Senhor.",
-        "comunhao": "Imploramos, Senhor, vossa clemência, para que estes divinos auxílios nos purifiquem dos pecados e nos preparem para as festas que se aproximam. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Is 61,1-2.10-11",
-            "titulo": "Leitura do livro do profeta Isaías",
-            "texto": "O espírito do Senhor Deus está sobre mim, porque o Senhor me ungiu; enviou-me para dar a boa-nova aos humildes, curar as feridas da alma, pregar a redenção para os cativos e a liberdade para os que estão presos; 2para proclamar o tempo da graça do Senhor. 10Exulto de alegria no Senhor e minha alma regozija-se em meu Deus; ele me vestiu com as vestes da salvação, envolveu-me com o manto da justiça e adornou-me como um noivo com sua coroa ou uma noiva com suas joias. 11Assim como a terra faz brotar a planta e o jardim faz germinar a semente, assim o Senhor Deus fará germinar a justiça e a sua glória diante de todas as nações."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl Lc 1",
-            "refrao": "A minha alma se alegra no meu Deus.",
-            "texto": "– A minha alma engrandece ao Senhor, e se alegrou o meu espírito em Deus, meu salvador, pois ele viu a pequenez de sua serva, desde agora as gerações hão de chamar-me de bendita.\n– O Poderoso fez por mim maravilhas, e santo é o seu nome! Seu amor, de geração em geração, chega a todos os que o respeitam.\n– De bens saciou os famintos e despediu, sem nada, os ricos. Acolheu Israel, seu servidor, fiel ao seu amor."
-          }
-        ],
-        "segundaLeitura": [
-          {
-            "referencia": "1Ts 5,16-24",
-            "titulo": "Leitura da primeira carta de São Paulo aos Tessalonicenses",
-            "texto": "Irmãos, 16estai sempre alegres! 17Rezai sem cessar. 18Dai graças em todas as circunstâncias, porque essa é, a vosso respeito, a vontade de Deus em Jesus Cristo. 19Não apagueis o espírito! 20Não desprezeis as profecias, 21mas examinai tudo e guardai o que for bom. 22Afastai-vos de toda espécie de maldade! 23Que o próprio Deus da paz vos santifique totalmente e que tudo aquilo que sois – espírito, alma, corpo – seja conservado sem mancha alguma para a vinda de nosso Senhor Jesus Cristo! 24Aquele que vos chamou é fiel; ele mesmo realizará isso."
-          }
-        ],
-        "evangelho": [
-          {
-            "referencia": "Jo 1,6-8.19-28",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo João",
-            "texto": "6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz. 19Este foi o testemunho de João, quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’, conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando se não és o Messias, nem Elias, nem o profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia, além do Jordão, onde João estava batizando."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Alegrai-vos sempre no Senhor! Repito, alegrai-vos! O Senhor está próximo. (Cf. Fl 4, 4-5)",
-        "comunhao": "Dizei aos desanimados: coragem, não temais; eis que chega o nosso Deus, ele mesmo nos salvará. (Cf. Is 35, 4)"
-      }
-    },
-    "2026-12-14": {
-      "data": "14/12/2026",
-      "liturgia": "São João da Cruz, presbítero e doutor da Igreja, Memória",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Ó Deus, que destes ao presbítero São João da Cruz total desapego de si mesmo e ardente amor à cruz, concedei que, imitando sempre o seu exemplo, cheguemos à contemplação eterna da vossa glória. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Deus todo-poderoso, voltai o vosso olhar para o sacrifício que vos oferecemos na comemoração de São João da Cruz e concedei-nos imitar em nossa vida os mistérios da paixão do Senhor que celebramos. Por Cristo, nosso Senhor.",
-        "comunhao": "Ó Deus, manifestastes de modo admirável o mistério da cruz na vida do presbítero São João; concedei-nos benigno que, fortalecidos por este sacrifício, permaneçamos fiéis a Cristo e trabalhemos na Igreja para a salvação de todos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Nm 24,2-7.15-17",
-            "titulo": "Leitura do livro dos Números",
-            "texto": "Naqueles dias, 2Balaão levantou os olhos e viu Israel acampado por tribos. O espírito de Deus veio sobre ele, 3e Balaão pronunciou seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos; 4oráculo daquele que ouve as palavras de Deus, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 5Como são belas as tuas tendas, ó Jacó, e as tuas moradas, ó Israel! 6Elas se estendem como vales, como jardins ao longo de um rio, como aloés que o Senhor plantou, como cedros junto das águas. 7A água transborda de seus cântaros, e sua semente é ricamente regada. Seu rei é mais poderoso do que Agag, seu reino está em ascensão”. 15E Balaão continuou pronunciando o seu poema: “Oráculo de Balaão, filho de Beor, oráculo do homem que tem os olhos abertos, 16oráculo daquele que ouve as palavras de Deus e conhece os pensamentos do Altíssimo, que vê o que o Poderoso lhe faz ver, que cai, e seus olhos se abrem. 17Eu o vejo, mas não agora; e o contemplo, mas não de perto. Uma estrela sai de Jacó, e um cetro se levanta de Israel”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 24(25)",
-            "refrao": "Fazei-me conhecer a vossa estrada, ó Senhor!",
-            "texto": "– Mostrai-me, ó Senhor, vossos caminhos e fazei-me conhecer a vossa estrada! Vossa verdade me oriente e me conduza, porque sois o Deus da minha salvação.\n– Recordai, Senhor meu Deus, vossa ternura e a vossa compaixão, que são eternas! De mim lembrai-vos, porque sois misericórdia e sois bondade sem limites, ó Senhor!\n– O Senhor é piedade e retidão e reconduz ao bom caminho os pecadores. Ele dirige os humildes na justiça, e aos pobres ele ensina o seu caminho."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 21,23-27",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "Naquele tempo, 23Jesus voltou ao templo. Enquanto ensinava, os sumos sacerdotes e os anciãos do povo aproximaram-se dele e perguntaram: “Com que autoridade fazes essas coisas? Quem te deu tal autoridade?” 24Jesus respondeu-lhes: “Também eu vos farei uma pergunta. Se vós me responderdes, também eu vos direi com que autoridade faço essas coisas. 25Donde vinha o batismo de João? Do céu ou dos homens?” Eles refletiam entre si: “Se dissermos ‘do céu’, ele nos dirá: ‘Por que não acreditastes nele?’ 26Se dissermos ‘dos homens’, temos medo do povo, pois todos têm João Batista na conta de profeta”. 27Eles então responderam a Jesus: “Não sabemos”. Ao que Jesus também respondeu: “Eu também não vos direi com que autoridade faço essas coisas”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Quanto a mim, que eu me glorie somente da cruz do Senhor nosso, Jesus Cristo. Por ele, o mundo está crucificado para mim, como eu estou crucificado para o mundo. (Gl 6, 14)",
-        "comunhao": "Se alguém quer me seguir, renuncie a si mesmo, tome a sua cruz e me siga, diz o Senhor. (Cf. Mt 16, 24)"
-      }
-    },
     "2026-12-15": {
       "data": "15/12/2026",
       "liturgia": "3ª feira da 3ª Semana do Advento",
@@ -285,6 +199,97 @@
       "antifonas": {
         "entrada": "Aquele que há de vir chegará sem demora, e já não haverá mais temor entre nós, porque ele é o nosso Salvador. (Cf. Hb 10, 37)",
         "comunhao": "O sol nascente nos veio visitar, para guiar os nossos passos no caminho da paz. (Cf. Lc 1, 78-79)"
+      }
+    },
+    "2026-12-20": {
+      "data": "20/12/2026",
+      "liturgia": "4º Domingo do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Infundi, Senhor, a vossa graça em nossos corações para que, conhecendo pela anunciação do anjo e encarnação de Jesus Cristo vosso Filho, cheguemos, por sua paixão e cruz, à glória da ressurreição. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Senhor, o mesmo Espírito Santo que com seu poder fecundou o seio de Maria, santifique estas oferendas, colocadas sobre o vosso altar. Por Cristo, nosso Senhor.",
+        "comunhao": "Ó Deus todo-poderoso, tendo recebido o penhor da eterna redenção, nós vos pedimos que, quanto mais se aproxima a festa as salvação, tanto mais cresça o nosso fervor para celebrar dignamente o mistério do Natal do vosso Filho. Que vive e reina pelos séculos dos séculos.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "2Sm 7,1-5.8-12.14.16",
+            "titulo": "Leitura do segundo livro de Samuel",
+            "texto": "Tendo-se o rei Davi instalado já em sua casa e tendo-lhe o Senhor dado a paz, livrando-o de todos os seus inimigos, 2ele disse ao profeta Natã: “Vê, eu resido num palácio de cedro, e a arca de Deus está alojada numa tenda!” 3Natã respondeu ao rei: “Vai e faze tudo o que diz o teu coração, pois o Senhor está contigo”. 4Mas, nessa mesma noite, a palavra do Senhor foi dirigida a Natã nestes termos: 5“Vai dizer ao meu servo Davi: ‘Assim fala o Senhor: Porventura és tu que me construirás uma casa para eu habitar? 8Fui eu que te tirei do pastoreio, do meio das ovelhas, para que fosses o chefe do meu povo, Israel. 9Estive contigo em toda parte por onde andaste e exterminei diante de ti todos os teus inimigos, fazendo o teu nome tão célebre como o dos homens mais famosos da terra. 10Vou preparar um lugar para o meu povo, Israel: eu o implantarei, de modo que possa morar lá sem jamais ser inquietado. Os homens violentos não tornarão a oprimi-lo como outrora, 11no tempo em que eu estabelecia juízes sobre o meu povo, Israel. Concedo-te uma vida tranquila, livrando-te de todos os teus inimigos. E o Senhor te anuncia que te fará uma casa. 12Quando chegar o fim dos teus dias e repousares com teus pais, então suscitarei, depois de ti, um filho teu e confirmarei a sua realeza. 14Eu serei para ele um pai e ele será para mim um filho. 16Tua casa e teu reino serão estáveis para sempre diante de mim, e teu trono será firme para sempre’”."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 88(89)",
+            "refrao": "Ó Senhor, eu cantarei eternamente o vosso amor!",
+            "texto": "– Ó Senhor, eu cantarei eternamente o vosso amor, de geração em geração eu cantarei vossa verdade! Porque dissestes: “O amor é garantido para sempre!” E a vossa lealdade é tão firme como os céus.\n– “Eu firmei uma aliança com meu servo, meu eleito, e eu fiz um juramento a Davi, meu servidor. Para sempre, no teu trono, firmarei tua linhagem, de geração em geração garantirei o teu reinado!\n– Ele, então, me invocará: ‘Ó Senhor, vós sois meu Pai, sois meu Deus, sois meu rochedo onde encontro a salvação!’ Guardarei eternamente para ele a minha graça e com ele firmarei minha aliança indissolúvel.”"
+          }
+        ],
+        "segundaLeitura": [
+          {
+            "referencia": "Rm 16,25-27",
+            "titulo": "Leitura da carta de são Paulo aos Romanos",
+            "texto": "Irmãos, 25glória seja dada àquele que tem o poder de vos confirmar na fidelidade ao meu evangelho e à pregação de Jesus Cristo, de acordo com a revelação do mistério mantido em sigilo desde sempre. 26Agora esse mistério foi manifestado e, mediante as Escrituras proféticas, conforme determinação do Deus eterno, foi levado ao conhecimento de todas as nações, para trazê-las à obediência da fé. 27A ele, o único Deus, o sábio, por meio de Jesus Cristo, a glória pelos séculos dos séculos. Amém!"
+          }
+        ],
+        "evangelho": [
+          {
+            "referencia": "Lc 1,26-38",
+            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
+            "texto": "Naquele tempo, 26o anjo Gabriel foi enviado por Deus a uma cidade da Galileia, chamada Nazaré, 27a uma virgem, prometida em casamento a um homem chamado José. Ele era descendente de Davi, e o nome da virgem era Maria. 28O anjo entrou onde ela estava e disse: “Alegra-te, cheia de graça, o Senhor está contigo!” 29Maria ficou perturbada com essas palavras e começou a pensar qual seria o significado da saudação. 30O anjo, então, disse-lhe: “Não tenhas medo, Maria, porque encontraste graça diante de Deus. 31Eis que conceberás e darás à luz um filho, a quem porás o nome de Jesus. 32Ele será grande, será chamado Filho do Altíssimo, e o Senhor Deus lhe dará o trono de seu pai Davi. 33Ele reinará para sempre sobre os descendentes de Jacó, e o seu reino não terá fim”. 34Maria perguntou ao anjo: “Como acontecerá isso se eu não conheço homem algum?” 35O anjo respondeu: “O Espírito virá sobre ti, e o poder do Altíssimo te cobrirá com sua sombra. Por isso, o menino que vai nascer será chamado santo, Filho de Deus. 36Também Isabel, tua parenta, concebeu um filho na velhice. Este já é o sexto mês daquela que era considerada estéril, 37porque para Deus nada é impossível”. 38Maria, então, disse: “Eis aqui a serva do Senhor; faça-se em mim segundo a tua palavra!” E o anjo retirou-se."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Céus, deixai cair o orvalho, as nuvens façam chover o justo; abra-se a terra, deixe germinar o Salvador! (Cf. Is 45, 8)",
+        "comunhao": "Eis que uma virgem conceberá e dará à luz um filho; e lhe porá o nome de Emanuel. (Is 7, 14)"
+      }
+    },
+    "2026-12-21": {
+      "data": "21/12/2026",
+      "liturgia": "2ª feira da 4ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Ouvi com bondade, ó Senhor, as preces do vosso povo, para que, alegrando-nos hoje com a vinda do vosso Filho Unigênito em nossa carne, alcancemos o prêmio da vida eterna, quando ele vier em sua glória. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
+        "oferendas": "Acolhei, com bondade, Senhor misericordioso, estes dons que destes à vossa Igreja, para que vos fossem oferecidos; o vosso poder os transforme em sacramento da nossa salvação. Por Cristo, nosso Senhor.",
+        "comunhao": "Ó Senhor, que a participação nestes divinos mistérios fortaleça sempre o vosso povo para que, dedicando-se ao vosso serviço, receba a plenitude da salvação. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Ct 2,8-14",
+            "titulo": "Leitura do livro do Cântico dos Cânticos",
+            "texto": "É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9O meu amado parece uma gazela ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10O meu amado me fala, dizendo: “Levanta-te, minha amada, minha rola, formosa minha, e vem! 11O inverno já passou, as chuvas pararam e já se foram. 12No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante”."
+          },
+          {
+            "referencia": "Sf 3,14-18a",
+            "titulo": "Leitura da Profecia de Sofonias",
+            "texto": "14Canta de alegria, cidade de Sião; rejubila, povo de Israel! Alegra-te e exulta de todo o coração, cidade de Jerusalém! 15O Senhor revogou a sentença contra ti, afastou teus inimigos; o rei de Israel é o Senhor, ele está no meio de ti, nunca mais temerás o mal. 16Naquele dia se dirá a Jerusalém: “Não temas, Sião, não te deixes levar pelo desânimo! 17O Senhor, teu Deus, está no meio de ti, o valente guerreiro que te salva; ele exultará de alegria por ti, movido por amor; exultará por ti, entre louvores, 18como nos dias de festa."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 32(33)",
+            "refrao": "R. Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!",
+            "texto": "– Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\n– Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar. Feliz o povo cujo Deus é o Senhor e a nação que escolheu por sua herança!\n– No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 1,39-45",
+            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
+            "texto": "39Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre, e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Eis que chega o Senhor dos senhores; e ele será chamado Emanuel, Deus conosco. (Cf. Is 7, 14; 8, 10)",
+        "comunhao": "Feliz és tu que acreditaste, porque se cumprirá o que te foi dito da parte do Senhor. (Cf. Lc 1, 45)"
       }
     }
   }
