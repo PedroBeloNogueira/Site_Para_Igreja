@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-15T06:47:09.963Z",
+  "atualizadoEm": "2026-12-16T04:23:35.398Z",
   "liturgias": {
-    "2026-12-15": {
-      "data": "15/12/2026",
-      "liturgia": "3ª feira da 3ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ó Deus, que por meio do vosso Unigênito nos tornastes nova criatura, considerai a obra da vossa misericórdia e purificai-nos da smanchas da antiga culpa no advento do vosso Filho. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, com bondade as nossas humildes preces e oferendas; e como não podemos invocar os nossos méritos,socorrei-nos com o remédio da vossa misericórdia. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos suplicamos, Senhor, que, saciados com o alimento espiritual, pela participação nestes santos mistérios, nos ensineis a apreciar com sabedoria as coisas terrenas e colocar nossas esperanças nos bens eternos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Sf 3,1-2.9-13",
-            "titulo": "Leitura da profecia de Sofonias",
-            "texto": "Assim fala o Senhor: 1“Ai de ti, rebelde e desonrada, cidade desumana. 2Ela não prestou ouvidos ao apelo, não aceitou a correção; não teve confiança no Senhor nem se aproximou de seu Deus. 9Darei aos povos, nesse tempo, lábios purificados, para que todos invoquem o nome do Senhor e lhe prestem culto em união de esforços. 10Desde além-rios da Etiópia, os que me adoram, os dispersos do meu povo, me trarão suas oferendas. 11Naquele dia, não terás de envergonhar-te por causa de todas as tuas obras com que prevaricaste contra mim; pois eu afastarei do teu meio teus fanfarrões arrogantes, e não continuarás a fazer de meu santo monte motivo de tuas vanglórias. 12E deixarei entre vós um punhado de homens humildes e pobres”. E no nome do Senhor porá sua esperança o resto de Israel. 13Eles não cometerão iniquidades nem falarão mentiras; não se encontrará em sua boca uma língua enganadora; serão apascentados e repousarão, e ninguém os molestará."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 33(34)",
-            "refrao": "Este infeliz gritou a Deus e foi ouvido.",
-            "texto": "– Bendirei o Senhor Deus em todo o tempo, seu louvor estará sempre em minha boca. Minha alma se gloria no Senhor; que ouçam os humildes e se alegrem!\n– Contemplai a sua face e alegrai-vos, e vosso rosto não se cubra de vergonha! Este infeliz gritou a Deus e foi ouvido, e o Senhor o libertou de toda angústia.\n– Mas ele volta a sua face contra os maus, para da terra apagar sua lembrança. Clamam os justos, e o Senhor bondoso escuta e de todas as angústias os liberta.\n– Do coração atribulado ele está perto e conforta os de espírito abatido. Mas o Senhor liberta a vida dos seus servos, e castigado não será quem nele espera."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 21,28-32",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "Naquele tempo, disse Jesus aos chefes dos sacerdotes e aos anciãos do povo: 28“Que vos parece? Um homem tinha dois filhos. Dirigindo-se ao primeiro, ele disse: ‘Filho, vai trabalhar hoje na vinha!’ 29O filho respondeu: ‘Não quero’. Mas depois mudou de opinião e foi. 30O pai dirigiu-se ao outro filho e disse a mesma coisa. Este respondeu: ‘Sim, senhor, eu vou’. Mas não foi. 31Qual dos dois fez a vontade do pai?” Os sumos sacerdotes e os anciãos do povo responderam: “O primeiro”. Então Jesus lhes disse: “Em verdade vos digo que os publicanos e as prostitutas vos precedem no Reino de Deus. 32Porque João veio até vós, num caminho de justiça, e vós não acreditastes nele. Ao contrário, os publicanos e as prostitutas creram nele. Vós, porém, mesmo vendo isso, não vos arrependestes para crer nele”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Eis que o Senhor virá e com ele todos os seus santos, e naquele dia brilhará uma grande luz. (Cf. Zc 14,5.7)",
-        "comunhao": "O Senhor, justo juiz, dará a coroa da justiça aos que esperam com amor a sua vinda. (Cf. 2Tm 4,8)"
-      }
-    },
     "2026-12-16": {
       "data": "16/12/2026",
       "liturgia": "4ª feira da 3ª Semana do Advento",
@@ -290,6 +250,46 @@
       "antifonas": {
         "entrada": "Eis que chega o Senhor dos senhores; e ele será chamado Emanuel, Deus conosco. (Cf. Is 7, 14; 8, 10)",
         "comunhao": "Feliz és tu que acreditaste, porque se cumprirá o que te foi dito da parte do Senhor. (Cf. Lc 1, 45)"
+      }
+    },
+    "2026-12-22": {
+      "data": "22/12/2026",
+      "liturgia": "3ª feira da 4ª Semana do Advento",
+      "cor": "Roxo",
+      "oracoes": {
+        "coleta": "Ó Deus, vendo o ser humano entregue à morte, quisestes salvá-lo pela vinda do vosso Filho Unigênito; fazei que, ao proclamarmos humildemente o mistério da encarnação, mereçamos entrar em comunhão com o Redentor. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Senhor, confiantes em vossa bondade, acorremos com nossos dons ao santo altar, para que, ao celebrarmos os vossos mistérios, sejamos purificados por vossa graça. Por Cristo, nosso Senhor.",
+        "comunhao": "Senhor, que a comunhão no vosso sacramento nos dê forças para caminharmos com boas obras ao encontro do Salvador que se aproxima, e para merecermos o prêmio da felicidade eterna. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Sm 1,24-28",
+            "titulo": "Leitura do primeiro livro de Samuel",
+            "texto": "Naqueles dias, 24Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor, em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança. 25Depois de sacrificarem o novilho, apresentaram o menino a Eli. 26E Ana disse-lhe: “Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença. 27Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica. 28Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida”. E adoraram o Senhor."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 1Sm 2",
+            "refrao": "Meu coração exultou no meu Senhor, salvador.",
+            "texto": "– Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus. Minha boca desafia os meus rivais porque me alegro com a vossa salvação.\n– O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\n– É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\n– O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 1,46-56",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
+            "texto": "Naquele tempo, 46Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Ó portas, levantai vossos frontões! Elevai-vos bem mais alto, antigas portas, a fim de que o Rei da glória possa entrar. (Cf. Sl 23,7)",
+        "comunhao": "A minha alma engrandece o Senhor, porque o Poderoso fez em mim maravilhas. (Cf. Lc 1,46.49)"
       }
     }
   }
