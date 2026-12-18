@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-17T15:52:10.8074938+00:00",
+  "atualizadoEm": "2026-12-18T00:44:31.2017502+00:00",
   "noticias": [
+    {
+      "titulo": "Comunidade Colo de Deus em Aparecida: a força do Evangelho",
+      "resumo": "Com cerca de quatro mil peregrinos reunidos em Aparecida (SP), o Geração Atômika 2026 evidencia a vitalidade da juventude católica brasileira e inaugura um novo tempo missionário: a Casa da Presença.",
+      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/comunidade-colo-deus-aparecida-forca-evangelho.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2024/luglio/11/Genfest-ad-AparecidaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-17T16:06:00.0000000+00:00"
+    },
     {
       "titulo": "Colômbia, mensagem de Natal dos bispos: desarmar os corações e depor as armas",
       "resumo": "Por ocasião do início da Novena de Aguinaldos, a Conferência Episcopal da Colômbia (CEC) constata uma “realidade dolorosa” vivida com maior intensidade em algumas regiões do país, onde se experimenta o sofrimento “nas famílias deslocadas, nas comunidades…",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/pizzaballa-patriarca-latino-jerusalem-em-gaza-sagrada-familia.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/2026-12-17-il-cardinale-pierbattista-pizzaballa-patriarca-latino-di-gerusalemme-e-arrivato1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-17T14:45:00.0000000+00:00"
-    },
-    {
-      "titulo": "Igreja e inteligência artificial em debate nas Jornadas Salesianas de Comunicação",
-      "resumo": "Encontro em Lisboa reúne especialistas, educadores e representantes da Igreja para refletir sobre os desafios éticos da inteligência artificial, a comunicação de crise e o papel da tecnologia na missão educativa e evangelizadora dos Salesianos.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/jornadas-salesianas-de-comunicacao-lisboa-igreja-ia.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/materiais-jornadas-salesianas-de-comunicacao-2026-noticiaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-17T12:46:00.0000000+00:00"
     }
   ]
 }
