@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-19T00:38:06.668Z",
+  "atualizadoEm": "2026-12-19T15:02:38.417Z",
   "liturgias": {
-    "2026-12-18": {
-      "data": "18/12/2026",
-      "liturgia": "6ª feira da 3ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Nós vos pedimos, Deus todo-poderoso: concedei, aos que sofremos na antiga escravidão sob o jugo do pecado, sejamos libertados pelo novo nascimento do vosso Filho que esperamos. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
-        "oferendas": "O sacrifício que celebramos em vossa honra nos torne agradáveis a vós, Senhor, para que possamos participar da eternidade do vosso Filho que, ao fazer-se mortal, nos libertou da morte. Ele, que convosco vive e reina para sempre.",
-        "comunhao": "Concedei-nos, Senhor, a vossa misericórdia no meio do vosso templo, para que possamos preparar dignamente a festa da redenção que se aproxima. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Jr 23,5-8",
-            "titulo": "Leitura do livro do profeta Jeremias",
-            "texto": "″Eis que virão dias, diz o Senhor, em que farei nascer um descendente de Davi; reinará como rei e será sábio, fará valer a justiça e a retidão na terra. 6Naqueles dias, Judá será salvo e Israel viverá tranquilo; este é o nome com que o chamarão: ‘Senhor, nossa justiça’. 7Eis que virão dias, diz o Senhor, em que já não se usará jurar ‘pela vida do Senhor que tirou os filhos de Israel do Egito’, 8mas sim ‘pela vida do Senhor que tirou e reconduziu os descendentes da casa de Israel desde o país do norte e todos os outros países para onde os expulsara; eles então irão habitar em sua terra'”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 71(72)",
-            "refrao": "Nos seus dias, a justiça florirá e paz em abundância, para sempre.",
-            "texto": "– Dai ao rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n– Libertará o indigente que suplica e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz e a vida dos humildes salvará.\n– Bendito seja o Senhor Deus de Israel, porque só ele realiza maravilhas! Bendito seja o seu nome glorioso! Bendito seja eternamente! Amém, amém!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 1,18-24",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Mateus",
-            "texto": "18A origem de Jesus Cristo foi assim: Maria, sua mãe, estava prometida em casamento a José, e, antes de viverem juntos, ela ficou grávida pela ação do Espírito Santo. 19José, seu marido, era justo e, não querendo denunciá-la, resolveu abandonar Maria em segredo. 20Enquanto José pensava nisso, eis que o anjo do Senhor apareceu-lhe, em sonho, e lhe disse: “José, filho de Davi, não tenhas medo de receber Maria como tua esposa, porque ela concebeu pela ação do Espírito Santo. 21Ela dará à luz um filho, e tu lhe darás o nome de Jesus, pois ele vai salvar o seu povo dos seus pecados”. 22Tudo isso aconteceu para se cumprir o que o Senhor havia dito pelo profeta: 23″Eis que a virgem conceberá e dará à luz um filho. Ele será chamado pelo nome de Emanuel, que significa: Deus está conosco”. 24Quando acordou, José fez conforme o anjo do Senhor havia mandado e aceitou sua esposa."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Está chegando o nosso Rei, Cristo que João anunciou como Cordeiro que há de vir.",
-        "comunhao": "O seu nome será Emanuel, que significa Deus conosco. (Cf. Mt 1, 23)"
-      }
-    },
     "2026-12-19": {
       "data": "19/12/2026",
       "liturgia": "Sábado da 3ª Semana do Advento",
@@ -301,6 +261,52 @@
       "antifonas": {
         "entrada": "Alegremo-nos todos no Senhor, porque nosso Salvador nasceu no mundo. Hoje, para nós, desceu do céu a verdadeira paz. (Cf. Sl 2, 7)",
         "comunhao": "O Verbo se fez carne, e vimos a sua glória. (Cf. Jo 1, 14)"
+      }
+    },
+    "2026-12-25": {
+      "data": "25/12/2026",
+      "liturgia": "Natal de Nosso Senhor Jesus Cristo, Solenidade",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, que admiravelmente criastes o ser humano e mais admiravelmente restabelecestes a sua dignidade, dai-nos participar da divindade do vosso Filho, que se dignou assumir a nossa humanidade. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Sejam de vosso agrado, Senhor, as oferendas da festa de hoje, que nos trazem a perfeita reconciliação e a plenitude do culto divino. Por Cristo, nosso Senhor.",
+        "comunhao": "Ó Deus de misericórdia, que o Salvador do mundo, hoje nascido, como nos fez nascer para a vida divina, nos conceda também a imortalidade. Ele, que vive e reina pelos séculos dos séculos.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "Is 52, 7-10",
+            "titulo": "Livro do Livro do Profeta Isaías",
+            "texto": "Como são belos, andando sobre os montes, os pés de quem anuncia e prega a paz, de quem anuncia o bem e prega a salvação, e diz a Sião: “Reina teu Deus!” 8Ouve-se a voz de teus vigias, eles levantam a voz, estão exultantes de alegria, sabem que verão com os próprios olhos o Senhor voltar a Sião. 9Alegrai-vos e exultai ao mesmo tempo, ó ruínas de Jerusalém, o Senhor consolou seu povo e resgatou Jerusalém.\n10O Senhor desnudou seu santo braço aos olhos de todas as nações; todos os confins da terra hão de ver a salvação que vem do nosso Deus."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 97(98)",
+            "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+            "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai!\n— Cantai salmos ao Senhor ao som da harpa e da cítara suave! Aclamai, com os clarins e as trombetas, ao Senhor, o nosso Rei!\n"
+          }
+        ],
+        "segundaLeitura": [
+          {
+            "referencia": "Hb 1, 1-6",
+            "titulo": "Leitura da Carta aos Hebreus",
+            "texto": "Muitas vezes e de muitos modos falou Deus outrora aos nossos pais, pelos profetas; 2nestes dias, que são os últimos, ele nos falou por meio do Filho, a quem ele constituiu herdeiro de todas as coisas e pelo qual também ele criou o universo.\n3Este é o esplendor da glória do Pai, a expressão do seu ser. Ele sustenta o universo com o poder de sua palavra. Tendo feito a purificação dos pecados, ele sentou-se à direita da majestade divina, nas alturas. 4Ele foi colocado tanto acima dos anjos quanto o nome que ele herdou supera o nome deles.\n5De fato, a qual dos anjos Deus disse alguma vez: “Tu és o meu Filho, eu hoje te gerei?” Ou ainda: “Eu serei para ele um Pai e ele será para mim um filho?” 6Mas, quando faz entrar o Primogênito no mundo, Deus diz: “Todos os anjos devem adorá-lo!”"
+          }
+        ],
+        "evangelho": [
+          {
+            "referencia": "Jo 1, 1-18",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+            "texto": "No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2No princípio estava ela com Deus. 3Tudo foi feito por ela, e sem ela nada se fez de tudo que foi feito. 4Nela estava a vida, e a vida era a luz dos homens. 5E a luz brilha nas trevas, e as trevas não conseguiram dominá-la. 6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz: 9daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano. 10A Palavra estava no mundo — e o mundo foi feito por meio dela — mas o mundo não quis conhecê-la. 11Veio para o que era seu, e os seus não a acolheram. 12Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, 13pois estes não nasceram do sangue nem da vontade da carne nem da vontade do varão, mas de Deus mesmo. 14E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. 15Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: O que vem depois de mim passou à minha frente, porque ele existia antes de mim”. 16De sua plenitude todos nós recebemos graça por graça. 17Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Nasceu para nós um menino, foi nos dado um filho; ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável. (Is 9, 5)",
+        "comunhao": "Os confins do universo contemplaram a salvação do nosso Deus. (Cf. Sl 97, 3)"
       }
     }
   }
