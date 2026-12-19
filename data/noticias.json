@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-19T15:02:46.1112779+00:00",
+  "atualizadoEm": "2026-12-19T19:09:05.8963106+00:00",
   "noticias": [
+    {
+      "titulo": "Ucrânia, Cuba, Venezuela: as correntes quebradas pela esperança do Natal",
+      "resumo": "A libertação de dezenas de prisioneiros de guerra e detentos abre novas possibilidades para o caminho da paz e da reconciliação. A Federação Russa e a Ucrânia trocam mais de 3.000 pessoas; entre Cuba e Venezuela, foi anunciada a libertação de mais de 1.700…",
+      "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/ucrania-cuba-venezuela-correntes-quebradas-esperanca.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/17/09/1797497571054.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-19T15:01:00.0000000+00:00"
+    },
     {
       "titulo": "Cavadini: saber que somos amados, é assim que a humanidade se cura",
       "resumo": "O teólogo estadunidense, agraciado com o Prêmio Ratzinger 2026, reflete sobre as raízes agostinianas do pensamento de Bento XVI e Leão XIV. Em entrevista à mídia vaticana, ele explica por que a teologia deve estar atenta às questões mais profundas do ser…",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/sao-belarmino-paroquia-aguarda-papa-leao.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/14/img-6954.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-19T12:50:00.0000000+00:00"
-    },
-    {
-      "titulo": "Papa Leão destaca missão da teologia e legado de Bento XVI",
-      "resumo": "Em audiência neste sábado (19), na entrega do Prêmio Ratzinger 2026, o Pontífice homenageou o teólogo John Cavadini e afirmou que a ciência da fé não deve se limitar a exercícios acadêmicos, mas apontar para Cristo e ensinar a olhar o mundo à luz do Evangelho.",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-destaca-missao-teologia-legado-bento-xvi.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/sequenza-01-01-07-13-15-immagine010.png/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.png",
-      "publicadaEm": "2026-12-19T11:39:00.0000000+00:00"
     }
   ]
 }
