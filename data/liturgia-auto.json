@@ -1,51 +1,6 @@
 {
-  "atualizadoEm": "2026-12-22T02:42:54.747Z",
+  "atualizadoEm": "2026-12-22T16:55:47.065Z",
   "liturgias": {
-    "2026-12-21": {
-      "data": "21/12/2026",
-      "liturgia": "2ª feira da 4ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ouvi com bondade, ó Senhor, as preces do vosso povo, para que, alegrando-nos hoje com a vinda do vosso Filho Unigênito em nossa carne, alcancemos o prêmio da vida eterna, quando ele vier em sua glória. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
-        "oferendas": "Acolhei, com bondade, Senhor misericordioso, estes dons que destes à vossa Igreja, para que vos fossem oferecidos; o vosso poder os transforme em sacramento da nossa salvação. Por Cristo, nosso Senhor.",
-        "comunhao": "Ó Senhor, que a participação nestes divinos mistérios fortaleça sempre o vosso povo para que, dedicando-se ao vosso serviço, receba a plenitude da salvação. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Ct 2,8-14",
-            "titulo": "Leitura do livro do Cântico dos Cânticos",
-            "texto": "É a voz do meu amado! Eis que ele vem saltando pelos montes, pulando sobre as colinas. 9O meu amado parece uma gazela ou um cervo ainda novo. Eis que ele está de pé atrás de nossa parede, espiando pelas janelas, observando através das grades. 10O meu amado me fala, dizendo: “Levanta-te, minha amada, minha rola, formosa minha, e vem! 11O inverno já passou, as chuvas pararam e já se foram. 12No campo aparecem as flores, chegou o tempo das canções, a rola já faz ouvir seu canto em nossa terra. 13Da figueira brotam os primeiros frutos, soltam perfume as vinhas em flor. Levanta-te, minha amada, formosa minha, e vem! 14Minha rola, que moras nas fendas da rocha, no esconderijo escarpado, mostra-me teu rosto, deixa-me ouvir tua voz! Pois a tua voz é tão doce, e gracioso o teu semblante”."
-          },
-          {
-            "referencia": "Sf 3,14-18a",
-            "titulo": "Leitura da Profecia de Sofonias",
-            "texto": "14Canta de alegria, cidade de Sião; rejubila, povo de Israel! Alegra-te e exulta de todo o coração, cidade de Jerusalém! 15O Senhor revogou a sentença contra ti, afastou teus inimigos; o rei de Israel é o Senhor, ele está no meio de ti, nunca mais temerás o mal. 16Naquele dia se dirá a Jerusalém: “Não temas, Sião, não te deixes levar pelo desânimo! 17O Senhor, teu Deus, está no meio de ti, o valente guerreiro que te salva; ele exultará de alegria por ti, movido por amor; exultará por ti, entre louvores, 18como nos dias de festa."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 32(33)",
-            "refrao": "R. Ó justos, alegrai-vos no Senhor! Cantai para o Senhor um canto novo!",
-            "texto": "– Dai graças ao Senhor ao som da harpa, na lira de dez cordas celebrai-o! Cantai para o Senhor um canto novo, com arte sustentai a louvação!\n– Mas os desígnios do Senhor são para sempre, e os pensamentos que ele traz no coração, de geração em geração, vão perdurar. Feliz o povo cujo Deus é o Senhor e a nação que escolheu por sua herança!\n– No Senhor nós esperamos confiantes, porque ele é nosso auxílio e proteção! Por isso o nosso coração se alegra nele, seu santo nome é nossa única esperança."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Lc 1,39-45",
-            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
-            "texto": "39Naqueles dias, Maria partiu para a região montanhosa, dirigindo-se, apressadamente, a uma cidade da Judeia. 40Entrou na casa de Zacarias e cumprimentou Isabel. 41Quando Isabel ouviu a saudação de Maria, a criança pulou no seu ventre, e Isabel ficou cheia do Espírito Santo. 42Com um grande grito, exclamou: “Bendita és tu entre as mulheres e bendito é o fruto do teu ventre! 43Como posso merecer que a mãe do meu Senhor me venha visitar? 44Logo que a tua saudação chegou aos meus ouvidos, a criança pulou de alegria no meu ventre. 45Bem-aventurada aquela que acreditou, porque será cumprido o que o Senhor lhe prometeu”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Eis que chega o Senhor dos senhores; e ele será chamado Emanuel, Deus conosco. (Cf. Is 7, 14; 8, 10)",
-        "comunhao": "Feliz és tu que acreditaste, porque se cumprirá o que te foi dito da parte do Senhor. (Cf. Lc 1, 45)"
-      }
-    },
     "2026-12-22": {
       "data": "22/12/2026",
       "liturgia": "3ª feira da 4ª Semana do Advento",
@@ -312,6 +267,46 @@
       "antifonas": {
         "entrada": "Os pastores foram às pressas e encontraram Maria e José e o recém-nascido deitado na manjedoura. (Cf. Lc 2,16)",
         "comunhao": "Nosso Deus foi visto na terra e com os homens conviveu. (Cf. Br 3,38)"
+      }
+    },
+    "2026-12-28": {
+      "data": "28/12/2026",
+      "liturgia": "Os Santos Inocentes, mártires, Festa",
+      "cor": "Vermelho",
+      "oracoes": {
+        "coleta": "Ó Deus, hoje os mártires Inocentes proclamaram o vosso louvor, não por palavras, mas pela morte; concedei que também nossa vida testemunhe a fé que nossos lábios professam. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, nós vos pedimos, os dons da devoção dos vossos fiéis, e purificai os que, com piedade, servem aos vossos mistérios, pelos quais são salvos também os que não vos conhecem. Por Cristo, nosso Senhor.",
+        "comunhao": "Concedei, Senhor, a plenitude da salvação aos fiéis que se alimentaram dos vossos mistérios na festa dos que, ainda sem falar, professaram a fé e foram glorificados pela graça do nascimento do vosso Filho. Que vive e reina pelos séculos dos séculos.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 1, 5–2, 2",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "5Caríssimos, a mensagem, que ouvimos de Jesus Cristo e vos anunciamos, é esta: Deus é luz e nele não há trevas. 6Se dissermos que estamos em comunhão com ele, mas andamos nas trevas, estamos mentindo e não nos guiamos pela verdade. 7Mas, se andamos na luz, como ele está na luz, então estamos em comunhão uns com os outros, e o sangue de seu Filho Jesus nos purifica de todo pecado. 8Se dissermos que não temos pecado, estamo-nos enganando a nós mesmos, e a verdade não está dentro de nós. 9Se reconhecermos nossos pecados, então Deus se mostra fiel e justo, para nos perdoar os pecados e nos purificar de toda culpa. 10Se dissermos que nunca pecamos, fazemos dele um mentiroso e sua palavra não está dentro de nós. 2, 1Meus filhinhos, escrevo isto para que não pequeis. No entanto, se alguém pecar, temos junto do Pai um Defensor: Jesus Cristo, o Justo. 2Ele é a vítima de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos pecados do mundo inteiro."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 123(124)",
+            "refrao": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador.",
+            "texto": "— Se o Senhor não estivesse ao nosso lado, quando os homens investiram contra nós, com certeza nos teriam devorado no furor de sua ira contra nós.\n— Então as águas nos teriam submergido, a correnteza nos teria arrastado, e então, por sobre nós teriam passado essas águas sempre mais impetuosas.\n— O laço arrebentou-se de repente, e assim nós conseguimos libertar-nos. O nosso auxílio está no nome do Senhor, do Senhor que fez o céu e fez a terra!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 2, 13-18",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
+            "texto": "13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”. 14José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15Ali ficou até a morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu Filho”. 16Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17Então se cumpriu o que foi dito pelo profeta Jeremias: 18“Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Inocentes, as crianças foram mortas por causa de Cristo, seguem o Cordeiro sem mancha, e cantam sem cessar: Glória a vós, Senhor!",
+        "comunhao": "Estes são os que foram resgatados do meio da humanidade como primeira oferta a Deus e ao Cordeiro. Eles seguem o Cordeiro aonde quer que vá. (Cf. Ap 14, 4)"
       }
     }
   }
