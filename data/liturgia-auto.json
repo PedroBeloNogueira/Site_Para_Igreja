@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-23T01:27:39.957Z",
+  "atualizadoEm": "2026-12-23T16:42:54.015Z",
   "liturgias": {
-    "2026-12-22": {
-      "data": "22/12/2026",
-      "liturgia": "3ª feira da 4ª Semana do Advento",
-      "cor": "Roxo",
-      "oracoes": {
-        "coleta": "Ó Deus, vendo o ser humano entregue à morte, quisestes salvá-lo pela vinda do vosso Filho Unigênito; fazei que, ao proclamarmos humildemente o mistério da encarnação, mereçamos entrar em comunhão com o Redentor. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Senhor, confiantes em vossa bondade, acorremos com nossos dons ao santo altar, para que, ao celebrarmos os vossos mistérios, sejamos purificados por vossa graça. Por Cristo, nosso Senhor.",
-        "comunhao": "Senhor, que a comunhão no vosso sacramento nos dê forças para caminharmos com boas obras ao encontro do Salvador que se aproxima, e para merecermos o prêmio da felicidade eterna. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "1Sm 1,24-28",
-            "titulo": "Leitura do primeiro livro de Samuel",
-            "texto": "Naqueles dias, 24Ana, logo que o desmamou, levou consigo Samuel à casa do Senhor, em Silo, e mais um novilho de três anos, três arrobas de farinha e um odre de vinho. O menino, porém, era ainda uma criança. 25Depois de sacrificarem o novilho, apresentaram o menino a Eli. 26E Ana disse-lhe: “Ouve, meu senhor, por tua vida, eu sou a mulher que esteve aqui orando ao Senhor, na tua presença. 27Eis o menino por quem eu pedi, e o Senhor ouviu a minha súplica. 28Portanto, eu também o ofereço ao Senhor, a fim de que só a ele sirva em todos os dias da sua vida”. E adoraram o Senhor."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 1Sm 2",
-            "refrao": "Meu coração exultou no meu Senhor, salvador.",
-            "texto": "– Exulta no Senhor meu coração, e se eleva a minha fronte no meu Deus. Minha boca desafia os meus rivais porque me alegro com a vossa salvação.\n– O arco dos fortes foi dobrado, foi quebrado, mas os fracos se vestiram de vigor. Os saciados se empregaram por um pão, mas os pobres e os famintos se fartaram. Muitas vezes deu à luz a que era estéril, mas a mãe de muitos filhos definhou.\n– É o Senhor quem dá a morte e dá a vida, faz descer à sepultura e faz voltar; é o Senhor quem faz o pobre e faz o rico, é o Senhor quem nos humilha e nos exalta.\n– O Senhor ergue do pó o homem fraco, e do lixo ele retira o indigente, para fazê-los assentar-se com os nobres num lugar de muita honra e distinção."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Lc 1,46-56",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo segundo Lucas",
-            "texto": "Naquele tempo, 46Maria disse: “A minha alma engrandece o Senhor, 47e o meu espírito se alegra em Deus, meu salvador, 48porque olhou para a humildade de sua serva. Doravante todas as gerações me chamarão bem-aventurada, 49porque o Todo-poderoso fez grandes coisas em meu favor. O seu nome é santo, 50e sua misericórdia se estende, de geração em geração, a todos os que o temem. 51Ele mostrou a força de seu braço: dispersou os soberbos de coração. 52Derrubou do trono os poderosos e elevou os humildes. 53Encheu de bens os famintos e despediu os ricos de mãos vazias. 54Socorreu Israel, seu servo, lembrando-se de sua misericórdia, 55conforme prometera aos nossos pais, em favor de Abraão e de sua descendência para sempre”. 56Maria ficou três meses com Isabel; depois voltou para casa."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Ó portas, levantai vossos frontões! Elevai-vos bem mais alto, antigas portas, a fim de que o Rei da glória possa entrar. (Cf. Sl 23,7)",
-        "comunhao": "A minha alma engrandece o Senhor, porque o Poderoso fez em mim maravilhas. (Cf. Lc 1,46.49)"
-      }
-    },
     "2026-12-23": {
       "data": "23/12/2026",
       "liturgia": "4ª feira da 4ª Semana do Advento",
@@ -307,6 +267,46 @@
       "antifonas": {
         "entrada": "Inocentes, as crianças foram mortas por causa de Cristo, seguem o Cordeiro sem mancha, e cantam sem cessar: Glória a vós, Senhor!",
         "comunhao": "Estes são os que foram resgatados do meio da humanidade como primeira oferta a Deus e ao Cordeiro. Eles seguem o Cordeiro aonde quer que vá. (Cf. Ap 14, 4)"
+      }
+    },
+    "2026-12-29": {
+      "data": "29/12/2026",
+      "liturgia": "5º Dia na Oitava de Natal",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus invisível e todo-poderoso, que dissipastes as trevas do mundo com a vinda da vossa luz, volvei para nós o vosso olhar sereno, a f im de que proclamemos dignamente a maravilha do nascimento do vosso Filho Unigênito. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, as nossas oferendas nesta admirável troca de dons, para que, oferecendo-vos o que nos destes, mereçamos acolher-vos em nós. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos pedimos, ó Deus todo-poderoso, que a nossa vida seja sempre sustentada pela força dos vossos santos mistérios. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 2,3-11",
+            "titulo": "Leitura da primeira carta de são João",
+            "texto": "Caríssimos, 3para saber que conhecemos Jesus, vejamos se guardamos os seus mandamentos. 4Quem diz: “Eu conheço a Deus”, mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele. 5Naquele, porém, que guarda a sua palavra, o amor de Deus é plenamente realizado. O critério para saber se estamos com Jesus é este: 6quem diz que permanece nele deve também proceder como ele procedeu. 7Caríssimos, não vos comunico um mandamento novo, mas um mandamento antigo, que recebestes desde o início; este mandamento antigo é a palavra que ouvistes. 8No entanto, o que vos escrevo é um mandamento novo – que é verdadeiro nele e em vós –, pois que as trevas passam e já brilha a luz verdadeira. 9Aquele que diz estar na luz, mas odeia o seu irmão, ainda está nas trevas. 10O que ama o seu irmão permanece na luz e não corre perigo de tropeçar. 11Mas o que odeia o seu irmão está nas trevas, caminha nas trevas e não sabe aonde vai, porque as trevas ofuscaram os seus olhos."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 95(96)",
+            "refrao": "O céu se rejubile e exulte a terra!",
+            "texto": "– Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\n– Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações e, entre os povos do universo, seus prodígios!\n– Foi o Senhor e nosso Deus quem fez os céus: diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 2,22-35",
+            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
+            "texto": "22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e José levaram Jesus a Jerusalém a fim de apresentá-lo ao Senhor. 23Conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino deve ser consagrado ao Senhor”. 24Foram também oferecer o sacrifício – um par de rolas ou dois pombinhos –, como está ordenado na lei do Senhor. 25Em Jerusalém havia um homem chamado Simeão, o qual era justo e piedoso e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor. 27Movido pelo Espírito, Simeão veio ao templo. Quando os pais trouxeram o menino Jesus para cumprir o que a lei ordenava, 28Simeão tomou o menino nos braços e bendisse a Deus: 29“Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30porque meus olhos viram a tua salvação, 31que preparaste diante de todos os povos: 32luz para iluminar as nações e glória do teu povo Israel”. 33O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34Simeão os abençoou e disse a Maria, a mãe de Jesus: “Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma”."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Pois Deus amou tanto o mundo, que deu o seu Filho Unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. (Cf. Jo 3,16)",
+        "comunhao": "Pela bondade e compaixão de nosso Deus, que sobre nós fará brilhar o Sol nascente. (Cf Lc 1,78)"
       }
     }
   }
