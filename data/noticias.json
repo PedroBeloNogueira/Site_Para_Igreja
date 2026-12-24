@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-23T16:43:02.2665355+00:00",
+  "atualizadoEm": "2026-12-24T01:32:03.4046603+00:00",
   "noticias": [
+    {
+      "titulo": "Conversa telefônica do Santo Padre com o presidente da Ucrânia",
+      "resumo": "A Sala de Imprensa da Santa Sé informou que nesta quarta-feira (23/12), ocorreu uma conversa telefônica entre o Santo Padre Leão XIV e presidente da Ucrânia, Volodymyr Zelensky.",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/conversa-telefonica-santo-padre-presidente-ucrania.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/29/2026-11-29-angelus/1795950453551.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-23T17:17:00.0000000+00:00"
+    },
     {
       "titulo": "Terra Santa, Pizzaballa: o sentido do Natal é redescobrir o desejo de recomeçar",
       "resumo": "Na tradicional mensagem para as festas, o patriarca incentiva os cristãos a ter esperança de que um futuro diferente é possível. Na coletiva de imprensa realizada nesta quarta-feira (23/12) em Jerusalém, o cardeal também lembra Gaza e a Cisjordânia e…",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/natal-criancas-negras-poesia-esperanca-entrevista-cyro-de-mattos.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/screenshot-2026-12-23-alle-11-48-16-01aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-23T13:46:00.0000000+00:00"
-    },
-    {
-      "titulo": "Frutos da Viagem Apostólica ao Uruguai reunidos em uma pesquisa",
-      "resumo": "Após a viagem apostólica de Leão XIV ao Uruguai, de 6 a 8 de novembro, o êxito do encontro do Santo Padre com o povo refletiu-se em uma pesquisa que avalia o impacto de sua visita.",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/uruguai-frutos-dviagem-apostolica-leao-xiv-pesquisa.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/11/08/2026-11-08-viaggio-apostolico-in-uruguay---santa-messa-alla-catt/1794151498100.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-23T13:28:00.0000000+00:00"
     }
   ]
 }
