@@ -1,28 +1,28 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-24T16:36:17.6566679+00:00",
+  "atualizadoEm": "2026-12-25T01:25:11.4419856+00:00",
   "noticias": [
+    {
+      "titulo": "Papa Leão: Deus veio para estar com os homens como seu companheiro de caminho",
+      "resumo": "Na missa da noite na Solenidade do Natal do Senhor, Leão XIV sublinhou que Deus \"fazendo-se homem, vindo na carne\", \"nos deu um critério de vida: a partilha\". \"A celebração desta Noite Santa recorda-nos que já não estamos sozinhos, que o Senhor está…",
+      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-missa-noite-natal-deus-companheiro-caminho-jesus.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/24/2026-12-24-natale-del-signore--santa-messa-nella-notte/1798148516192.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-24T21:49:00.0000000+00:00"
+    },
+    {
+      "titulo": "Pastoral Penitenciária na Beira, em Moçambique, promove Natal do recluso",
+      "resumo": "A iniciativa, que beneficiou mais de mil reclusos divididos por três estabelecimentos penitenciários da província de Sofala — dois na cidade da Beira e um na cidade do Dondo —, decorreu no sábado, 19 de dezembro, envolvendo agentes da Pastoral…",
+      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-mocambique-natal-pastoral-reclusos-solidariedade-pobres.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/24/natal-recluso-beira.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-24T16:20:00.0000000+00:00"
+    },
     {
       "titulo": "O significado da Encarnação do Verbo",
       "resumo": "Deus, em seu Filho Jesus Cristo, entrou na realidade humana e pecadora para dar-lhe os significados de vida, de paz e de amor.",
       "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/significado-encarnacao-verbo.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/29/sacra%20Famigliua%202.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-24T13:28:00.0000000+00:00"
-    },
-    {
-      "titulo": "Na Terra Santa ferida pela guerra, Belém celebra o nascimento do Príncipe da Paz",
-      "resumo": "O patriarca latino de Jerusalém participou dos eventos natalinos na cidade do nascimento de Jesus, na Cisjordânia. Em meio a um contexto regional marcado por tensões e incertezas, o gesto de proximidade com as famílias remete ao coração da mensagem cristã:…",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/belem-terra-santa-natal-patriarca-latino-pizzaballa.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/24/06/1798091810104.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-24T12:39:00.0000000+00:00"
-    },
-    {
-      "titulo": "Natal na Ucrânia: em tempos de guerra, as pessoas se aproximam dos sacerdotes",
-      "resumo": "Na cidade ucraniana, duramente atingida pelos ataques russos antes da trégua natalina, a vida das comunidades não para. Na véspera de Natal, o bispo greco-católico Vasyl Tuchapets fala do sofrimento da população, à qual o Papa, por meio do esmoleiro…",
-      "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/ucrania-natal-guerra-bispo-exarcado-jarkov.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/04/07/14/1744029475475.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-24T12:15:00.0000000+00:00"
     }
   ]
 }
