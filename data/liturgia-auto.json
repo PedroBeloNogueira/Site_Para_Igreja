@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-27T00:54:20.702Z",
+  "atualizadoEm": "2026-12-27T16:19:40.232Z",
   "liturgias": {
-    "2026-12-26": {
-      "data": "26/12/2026",
-      "liturgia": "Santo Estêvão, protomártir, Festa",
-      "cor": "Vermelho",
-      "oracoes": {
-        "coleta": "Senhor, concedei-nos imitar o que celebramos, para aprendermos a amar até os inimigos, pois festejamos o martírio de Santo Estêvão, que soube orar por seus perseguidores. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Senhor, ao celebrarmos hoje a gloriosa comemoração do mártir Santo Estevão, pedimos que vos sejam agradáveis as oferendas de nossa devoção. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos damos graças, Senhor, pela abundância da vossa misericórdia para conosco, pois nos salvais pelo nascimento do vosso Filho e nos alegrais com a celebração do mártir Santo Estêvão. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "At 6, 8-10; 7, 54-59",
-            "titulo": "Leitura dos Atos dos Apóstolos",
-            "texto": "8Naqueles dias, Estêvão, cheio de graça e poder, fazia prodígios e grandes sinais entre o povo. 9Mas alguns membros da chamada Sinagoga dos Libertos, junto com cirenenses e alexandrinos, e alguns da Cilícia e da Ásia, começaram a discutir com Estêvão. 10Porém, não conseguiam resistir à sabedoria e ao Espírito com que ele falava. 7, 54Ao ouvir essas palavras, eles ficaram enfurecidos e rangeram os dentes contra Estêvão. 55Estêvão, cheio do Espírito Santo, olhou para o céu e viu a glória de Deus e Jesus, de pé, à direita de Deus. 56E disse: “Estou vendo o céu aberto, e o Filho do Homem, de pé, à direita de Deus”. 57Mas eles, dando grandes gritos e, tapando os ouvidos, avançaram todos juntos contra Estêvão; 58arrastaram-no para fora da cidade e começaram a apedrejá-lo. As testemunhas deixaram suas vestes aos pés de um jovem, chamado Saulo. 59Enquanto o apedrejavam, Estêvão clamou dizendo: “Senhor Jesus, acolhe o meu espírito”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 30(31)",
-            "refrao": "Em vossas mãos, Senhor, entrego o meu espírito.",
-            "texto": "— Sede uma rocha protetora para mim, um abrigo bem seguro que me salve! Sim, sois vós a minha rocha e fortaleza; por vossa honra orientai-me e conduzi-me! \n— Em vossas mãos, Senhor, entrego o meu espírito, porque vós me salvareis, ó Deus fiel. Vosso amor me faz saltar de alegria, pois olhastes para as minhas aflições. \n— Eu entrego em vossas mãos o meu destino; libertai-me do inimigo e do opressor! Mostrai serena a vossa face ao vosso servo, e salvai-me pela vossa compaixão!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 10, 17-22",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-            "texto": "Naquele tempo, disse Jesus aos seus apóstolos: 17“Cuidado com os homens, porque eles vos entregarão aos tribunais e vos açoitarão nas suas sinagogas. 18Vós sereis levados diante de governadores e reis, por minha causa, para dar testemunho diante deles e das nações. 19Quando vos entregarem, não fiqueis preocupados como falar ou o que dizer. Então naquele momento vos será indicado o que deveis dizer. 20Com efeito, não sereis vós que havereis de falar, mas sim o Espírito do vosso Pai é que falará através de vós. 21O irmão entregará à morte o próprio irmão; o pai entregará o filho; os filhos se levantarão contra seus pais, e os matarão. 22Vós sereis odiados por todos, por causa do meu nome. Mas quem perseverar até o fim, esse será salvo."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Abriram-se as portas do céu para Santo Estêvão, que foi o primeiro dos mártires e por isso, coroado, triunfa no céu.",
-        "comunhao": "Apedrejavam Estêvão, que exclamava: Senhor Jesus, acolhe o meu espírito. (Cf. At 7, 59)"
-      }
-    },
     "2026-12-27": {
       "data": "27/12/2026",
       "liturgia": "Sagrada Família de Jesus, Maria e José, Festa",
@@ -296,6 +256,46 @@
       "antifonas": {
         "entrada": "Hoje a luz brilhará sobre nós, porque nasceu para nós o Senhor; ele será chamado Admirável, Deus, Príncipe da paz, Pai do mundo novo, o seu reino não terá fim. (Cf. Is 9, 2. 6; Lc 1, 33)",
         "comunhao": "Jesus Cristo é o mesmo ontem e hoje e por toda a eternidade. (Hb 13, 8)"
+      }
+    },
+    "2027-01-02": {
+      "data": "02/01/2027",
+      "liturgia": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, que vos dignastes iluminar vossa Igreja com o exemplo e a doutrina dos santos bispos Basílio e Gregório, concedei, nós vos pedimos, que aprendamos humildemente vossa verdade e a pratiquemos com fidelidade e amor. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Senhor, nós vos pedimos, aceitai esta oblação do vosso povo e fazei frutificar para nossa eterna salvação o sacrifício que, na memória dos Santos Basílio e Gregório, oferecemos para a vossa glória. Por Cristo, nosso Senhor.",
+        "comunhao": "Deus todo-poderoso, a mesa celestial revigore e aumente as forças do alto para podermos guardar íntegro o dom da fé e progredir no caminho da salvação que estes santos nos mostraram. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 2, 22-28",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "Caríssimos: 22quem é mentiroso, senão aquele que nega que Jesus é o Cristo? O Anticristo é aquele que nega o Pai e o Filho. 23Todo aquele que nega o Filho também não possui o Pai. Quem confessa o Filho possui também o Pai. 24Permaneça dentro de vós aquilo que ouvistes desde o princípio. Se o que ouvistes desde o princípio permanecer em vós, permanecereis com o Filho e com o Pai. 25E esta é a promessa que ele nos fez: a vida eterna. 26Escrevo isto a respeito dos que procuram desencaminhar-vos. 27Quanto a vós mesmos, a unção que recebestes da parte de Jesus permanece convosco, e não tendes necessidade de que alguém vos ensine. A sua unção vos ensina tudo, e ela é verdadeira e não mentirosa. Por isso, conforme a unção de Jesus vos ensinou, permanecei nele. 28Então, agora, filhinhos, permanecei nele. Assim poderemos ter plena confiança, quando ele se manifestar, e não seremos vergonhosamente afastados dele, quando da sua vinda."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 97",
+            "refrao": "Os confins do universo contemplaram a salvação do nosso Deus.",
+            "texto": "— Cantai ao Senhor Deus um canto novo, porque ele fez prodígios! Sua mão e o seu braço forte e santo alcançaram-lhe a vitória.\n— O Senhor fez conhecer a salvação, e às nações, sua justiça; recordou o seu amor sempre fiel pela casa de Israel.\n— Os confins do universo contemplaram a salvação do nosso Deus. Aclamai o Senhor Deus, ó terra inteira, alegrai-vos e exultai"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Jo 1, 19-28",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo João",
+            "texto": "19Este foi o testemunho de João quando os judeus enviaram de Jerusalém sacerdotes e levitas para perguntar: “Quem és tu?” 20João confessou e não negou. Confessou: “Eu não sou o Messias”. 21Eles perguntaram: “Quem és, então? És tu Elias?” João respondeu: “Não sou”. Eles perguntaram: “És o profeta?” Ele respondeu: “Não”. 22Perguntaram então: “Quem és, afinal? Temos que levar uma resposta para aqueles que nos enviaram. O que dizes de ti mesmo?” 23João declarou: “Eu sou a voz que grita no deserto: ‘Aplainai o caminho do Senhor’ – conforme disse o profeta Isaías”. 24Ora, os que tinham sido enviados pertenciam aos fariseus 25e perguntaram: “Por que então andas batizando se não és o Messias, nem Elias, nem o profeta?” 26João respondeu: “Eu batizo com água; mas no meio de vós está aquele que vós não conheceis 27e que vem depois de mim. Eu não mereço desamarrar a correia de suas sandálias”. 28Isso aconteceu em Betânia além do Jordão, onde João estava batizando."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Proclamem os povos a sabedoria dos santos e a Igreja celebre os seus louvores; seus nomes viverão pelos séculos dos séculos. (Cf. Eclo 44, 15. 14)",
+        "comunhao": "Nós anunciamos Cristo crucificado, poder e sabedoria de Deus. (Cf. 1Cor 1, 23-24)"
       }
     }
   }
