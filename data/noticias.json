@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-26T15:44:51.4266573+00:00",
+  "atualizadoEm": "2026-12-27T00:54:27.3087097+00:00",
   "noticias": [
+    {
+      "titulo": "Kulbokas: encerrada a trégua na Ucrânia, mísseis atingem Kiev. No Natal, a visita Zaporizhzhia",
+      "resumo": "O núncio apostólico na Ucrânia descreve à mídia vaticana uma capital sem água, energia elétrica ou aquecimento. Relata ainda a visita a Zaporizhzhia, cidade que “sofre com bombardeios contínuos”, inclusive durante o cessar-fogo: a Vigília de Natal passada…",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/nuncio-ucrania-fim-tregua-natal-visita-zaporizhzhia.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/18/1798307216300.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-26T18:17:00.0000000+00:00"
+    },
     {
       "titulo": "Papa manifesta pesar pelo falecimento do cardeal estadunidense Justin Rigali",
       "resumo": "Em telegrama enviado ao arcebispo de Filadélfia, Leão XIV expressa sua gratidão a Deus pelos longos anos de serviço à Igreja do purpurado, falecido no dia de Natal, aos 91 anos, e confia sua alma à misericórdia de Cristo, o Bom Pastor.",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/papa/news/2026-12/papa-leao-xiv-apelo-angelus-santo-estevao-cristaos-perseguidos.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283516966.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-26T11:28:00.0000000+00:00"
-    },
-    {
-      "titulo": "Angola: Bispos apelam ao amor, solidariedade, justiça e paz na celebração do Natal",
-      "resumo": "Em Angola, a festa do Natal, que celebra a Encarnação do Verbo Divino, o Emanuel, Deus connosco, que vem ao encontro da humanidade e se faz um de nós, está a ser vivida, à semelhança dos anos anteriores, com fé e esperança, apesar das dificuldades…",
-      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/igreja-angola-natal-bispos-paz-solidariedade-justica-partilha.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/26/yjhthm.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-26T11:15:00.0000000+00:00"
     }
   ]
 }
