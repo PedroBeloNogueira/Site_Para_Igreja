@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-28T20:07:58.839Z",
+  "atualizadoEm": "2026-12-29T03:44:58.933Z",
   "liturgias": {
-    "2026-12-28": {
-      "data": "28/12/2026",
-      "liturgia": "Os Santos Inocentes, mártires, Festa",
-      "cor": "Vermelho",
-      "oracoes": {
-        "coleta": "Ó Deus, hoje os mártires Inocentes proclamaram o vosso louvor, não por palavras, mas pela morte; concedei que também nossa vida testemunhe a fé que nossos lábios professam. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, nós vos pedimos, os dons da devoção dos vossos fiéis, e purificai os que, com piedade, servem aos vossos mistérios, pelos quais são salvos também os que não vos conhecem. Por Cristo, nosso Senhor.",
-        "comunhao": "Concedei, Senhor, a plenitude da salvação aos fiéis que se alimentaram dos vossos mistérios na festa dos que, ainda sem falar, professaram a fé e foram glorificados pela graça do nascimento do vosso Filho. Que vive e reina pelos séculos dos séculos.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "1Jo 1, 5–2, 2",
-            "titulo": "Leitura da Primeira Carta de São João",
-            "texto": "5Caríssimos, a mensagem, que ouvimos de Jesus Cristo e vos anunciamos, é esta: Deus é luz e nele não há trevas. 6Se dissermos que estamos em comunhão com ele, mas andamos nas trevas, estamos mentindo e não nos guiamos pela verdade. 7Mas, se andamos na luz, como ele está na luz, então estamos em comunhão uns com os outros, e o sangue de seu Filho Jesus nos purifica de todo pecado. 8Se dissermos que não temos pecado, estamo-nos enganando a nós mesmos, e a verdade não está dentro de nós. 9Se reconhecermos nossos pecados, então Deus se mostra fiel e justo, para nos perdoar os pecados e nos purificar de toda culpa. 10Se dissermos que nunca pecamos, fazemos dele um mentiroso e sua palavra não está dentro de nós. 2, 1Meus filhinhos, escrevo isto para que não pequeis. No entanto, se alguém pecar, temos junto do Pai um Defensor: Jesus Cristo, o Justo. 2Ele é a vítima de expiação pelos nossos pecados, e não só pelos nossos, mas também pelos pecados do mundo inteiro."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 123(124)",
-            "refrao": "Nossa alma como um pássaro escapou do laço que lhe armara o caçador.",
-            "texto": "— Se o Senhor não estivesse ao nosso lado, quando os homens investiram contra nós, com certeza nos teriam devorado no furor de sua ira contra nós.\n— Então as águas nos teriam submergido, a correnteza nos teria arrastado, e então, por sobre nós teriam passado essas águas sempre mais impetuosas.\n— O laço arrebentou-se de repente, e assim nós conseguimos libertar-nos. O nosso auxílio está no nome do Senhor, do Senhor que fez o céu e fez a terra!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Mt 2, 13-18",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
-            "texto": "13Depois que os magos partiram, o Anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, pega o menino e sua mãe e foge para o Egito! Fica lá até que eu te avise! Porque Herodes vai procurar o menino para matá-lo”. 14José levantou-se de noite, pegou o menino e sua mãe, e partiu para o Egito. 15Ali ficou até a morte de Herodes, para se cumprir o que o Senhor havia dito pelo profeta: “Do Egito chamei o meu Filho”. 16Quando Herodes percebeu que os magos o haviam enganado, ficou muito furioso. Mandou matar todos os meninos de Belém e de todo o território vizinho, de dois anos para baixo, exatamente conforme o tempo indicado pelos magos. 17Então se cumpriu o que foi dito pelo profeta Jeremias: 18“Ouviu-se um grito em Ramá, choro e grande lamento: é Raquel que chora seus filhos, e não quer ser consolada, porque eles não existem mais”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Inocentes, as crianças foram mortas por causa de Cristo, seguem o Cordeiro sem mancha, e cantam sem cessar: Glória a vós, Senhor!",
-        "comunhao": "Estes são os que foram resgatados do meio da humanidade como primeira oferta a Deus e ao Cordeiro. Eles seguem o Cordeiro aonde quer que vá. (Cf. Ap 14, 4)"
-      }
-    },
     "2026-12-29": {
       "data": "29/12/2026",
       "liturgia": "5º Dia na Oitava de Natal",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "Eis que vem o Senhor dos senhores, em suas mãos, o reino, o poder e o império. (Cf. Ml 3, 1; 1Cr 29, 12)",
         "comunhao": "Vimos sua estrela no Oriente, e viemos com presentes adorar o Senhor. (Cf. Mt 2, 2)"
+      }
+    },
+    "2027-01-04": {
+      "data": "04/01/2027",
+      "liturgia": "2ª feira do Tempo do Natal depois da Epifania",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, o vosso Verbo et3rno ornou a face do céu e assumiu da Virgem Maria a fragilidade da nossa carne. Nós vos pedimos: aquele que, como esplendor da verdade, apareceu entre nós, manifeste a plenitude do seu poder para a redenção do mundo. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
+        "oferendas": "Aceitai, Senhor, as nossas oferendas, nesta admirável troca de dons, para que oferecendo-vos o que nos destes, mereçamos acolher-vos em nós. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos pedimos, ó Deus todo-poderoso, que a nossa vida seja sempre sustentada pela força dos vossos santos mistérios. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 3, 22-4, 6",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "Caríssimos: 22qualquer coisa que pedimos recebemos dele, porque guardamos os seus mandamentos e fazemos o que é do seu agrado. 23Este é o seu mandamento: que creiamos no nome do seu Filho, Jesus Cristo, e nos amemos uns aos outros, de acordo com o mandamento que ele nos deu. 24Quem guarda os seus mandamentos permanece com Deus e Deus permanece com ele. Que ele permanece conosco, sabemo-lo pelo Espírito que ele nos deu.4, 1Caríssimos, não acrediteis em qualquer espírito, mas examinai os espíritos para ver se são de Deus, pois muitos falsos profetas vieram ao mundo. 2Este é o critério para saber se uma inspiração vem de Deus: todo espírito que leva a professar que Jesus Cristo veio na carne é de Deus; 3e todo espírito que não professa a fé em Jesus não é de Deus; é o espírito do Anticristo. Ouvistes dizer que o Anticristo virá; pois bem, ele já está no mundo. 4Filhinhos, vós sois de Deus e vós vencestes o Anticristo. Pois convosco está quem é maior do que aquele que está no mundo. 5Os vossos adversários são do mundo; por isso, agem conforme o mundo, e o mundo lhes presta ouvidos. 6Nós somos de Deus. Quem conhece a Deus, escuta-nos; quem não é de Deus não nos escuta. Nisto reconhecemos o espírito da verdade e o espírito do erro."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 2, 7-8. 10-11",
+            "refrao": "Eu te darei por tua herança os povos todos.",
+            "texto": "— O decreto do Senhor promulgarei, foi assim que me falou o Senhor Deus: “Tu és meu Filho, e eu hoje te gerei!” Podes pedir-me, e em resposta eu te darei por tua herança os povos todos e as nações, e há de ser a terra inteira o teu domínio\n— E agora, poderosos, entendei; soberanos, aprendei esta lição: Com temor servi a Deus, rendei-lhe glória e prestai-lhe homenagem com respeito!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mt 4, 12-17. 23-25",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Mateus",
+            "texto": "Naquele tempo, 12ao saber que João tinha sido preso, Jesus voltou para a Galileia. 13Deixou Nazaré e foi morar em Cafarnaum, que fica às margens do mar da Galileia, 14no território de Zabulon e Neftali, para se cumprir o que foi dito pelo profeta Isaías: 15“Terra de Zabulon, terra de Neftali, caminho do mar, região do outro lado do rio Jordão, Galileia dos pagãos! 16O povo que vivia nas trevas viu uma grande luz; e para os que viviam na região escura da morte brilhou uma luz”.\n17Daí em diante, Jesus começou a pregar, dizendo: “Convertei-vos, porque o Reino dos Céus está próximo”. 23Jesus andava por toda a Galileia, ensinando em suas sinagogas, pregando o Evangelho do Reino e curando todo tipo de doença e enfermidade do povo. 24E sua fama espalhou-se por toda a Síria. Levavam-lhe todos os doentes, que sofriam diversas enfermidades e tormentos: endemoninhados, epiléticos e paralíticos. E Jesus os curava. 25Numerosas multidões o seguiam, vindas da Galileia, da Decápole, de Jerusalém, da Judeia, e da região além do Jordão."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Raiou para nós um dia de bênção; vinde, nações, e adorai o Senhor, porque grande luz desceu sobre a terra!",
+        "comunhao": "Contemplemos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. (Cf. Jo 1, 14)"
       }
     }
   }
