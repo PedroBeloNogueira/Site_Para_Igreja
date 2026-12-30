@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-30T01:54:27.132Z",
+  "atualizadoEm": "2026-12-30T17:06:42.119Z",
   "liturgias": {
-    "2026-12-29": {
-      "data": "29/12/2026",
-      "liturgia": "5º Dia na Oitava de Natal",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Ó Deus invisível e todo-poderoso, que dissipastes as trevas do mundo com a vinda da vossa luz, volvei para nós o vosso olhar sereno, a f im de que proclamemos dignamente a maravilha do nascimento do vosso Filho Unigênito. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Aceitai, Senhor, as nossas oferendas nesta admirável troca de dons, para que, oferecendo-vos o que nos destes, mereçamos acolher-vos em nós. Por Cristo, nosso Senhor.",
-        "comunhao": "Nós vos pedimos, ó Deus todo-poderoso, que a nossa vida seja sempre sustentada pela força dos vossos santos mistérios. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "1Jo 2,3-11",
-            "titulo": "Leitura da primeira carta de são João",
-            "texto": "Caríssimos, 3para saber que conhecemos Jesus, vejamos se guardamos os seus mandamentos. 4Quem diz: “Eu conheço a Deus”, mas não guarda os seus mandamentos, é mentiroso, e a verdade não está nele. 5Naquele, porém, que guarda a sua palavra, o amor de Deus é plenamente realizado. O critério para saber se estamos com Jesus é este: 6quem diz que permanece nele deve também proceder como ele procedeu. 7Caríssimos, não vos comunico um mandamento novo, mas um mandamento antigo, que recebestes desde o início; este mandamento antigo é a palavra que ouvistes. 8No entanto, o que vos escrevo é um mandamento novo – que é verdadeiro nele e em vós –, pois que as trevas passam e já brilha a luz verdadeira. 9Aquele que diz estar na luz, mas odeia o seu irmão, ainda está nas trevas. 10O que ama o seu irmão permanece na luz e não corre perigo de tropeçar. 11Mas o que odeia o seu irmão está nas trevas, caminha nas trevas e não sabe aonde vai, porque as trevas ofuscaram os seus olhos."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 95(96)",
-            "refrao": "O céu se rejubile e exulte a terra!",
-            "texto": "– Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome!\n– Dia após dia anunciai sua salvação, manifestai a sua glória entre as nações e, entre os povos do universo, seus prodígios!\n– Foi o Senhor e nosso Deus quem fez os céus: diante dele vão a glória e a majestade, e o seu templo, que beleza e esplendor!"
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Lc 2,22-35",
-            "titulo": "Proclamação do evangelho de Jesus Cristo segundo Lucas",
-            "texto": "22Quando se completaram os dias para a purificação da mãe e do filho, conforme a lei de Moisés, Maria e José levaram Jesus a Jerusalém a fim de apresentá-lo ao Senhor. 23Conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino deve ser consagrado ao Senhor”. 24Foram também oferecer o sacrifício – um par de rolas ou dois pombinhos –, como está ordenado na lei do Senhor. 25Em Jerusalém havia um homem chamado Simeão, o qual era justo e piedoso e esperava a consolação do povo de Israel. O Espírito Santo estava com ele 26e lhe havia anunciado que não morreria antes de ver o Messias que vem do Senhor. 27Movido pelo Espírito, Simeão veio ao templo. Quando os pais trouxeram o menino Jesus para cumprir o que a lei ordenava, 28Simeão tomou o menino nos braços e bendisse a Deus: 29“Agora, Senhor, conforme a tua promessa, podes deixar teu servo partir em paz; 30porque meus olhos viram a tua salvação, 31que preparaste diante de todos os povos: 32luz para iluminar as nações e glória do teu povo Israel”. 33O pai e a mãe de Jesus estavam admirados com o que diziam a respeito dele. 34Simeão os abençoou e disse a Maria, a mãe de Jesus: “Este menino vai ser causa tanto de queda como de reerguimento para muitos em Israel. Ele será um sinal de contradição. 35Assim serão revelados os pensamentos de muitos corações. Quanto a ti, uma espada te traspassará a alma”."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Pois Deus amou tanto o mundo, que deu o seu Filho Unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. (Cf. Jo 3,16)",
-        "comunhao": "Pela bondade e compaixão de nosso Deus, que sobre nós fará brilhar o Sol nascente. (Cf Lc 1,78)"
-      }
-    },
     "2026-12-30": {
       "data": "30/12/2026",
       "liturgia": "6º Dia na Oitava de Natal",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "Raiou para nós um dia de bênção; vinde, nações, e adorai o Senhor, porque grande luz desceu sobre a terra!",
         "comunhao": "Contemplemos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. (Cf. Jo 1, 14)"
+      }
+    },
+    "2027-01-05": {
+      "data": "05/01/2027",
+      "liturgia": "3ª feira do Tempo do Natal depois da Epifania",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, cujo Filho Unigênito se manifestou na realidade da nossa carne, concedei-nos que, reconhecendo-o exteriormente semelhante a nós, sejamos interiormente renovados por Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Acolhei benigno, Senhor, nós vos pedimos, as oferendas do vosso povo, para que alcancemos pelos celestes sacramentos o que professamos filialmente pela fé. Por Cristo, nosso Senhor.",
+        "comunhao": "Ó Deus, que vindes ao nosso encontro pela participação neste sacramento, realizai em nossos corações os efeitos de sua força, para que, ao recebermos o vosso dom, sejamos a ele configurados. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 4, 7-10",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "7Caríssimos, amemo-nos uns aos outros, porque o amor vem de Deus e todo aquele que ama nasceu de Deus e conhece Deus. 8Quem não ama, não chegou a conhecer Deus, pois Deus é amor. 9Foi assim que o amor de Deus se manifestou entre nós: Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. 10Nisto consiste o amor: não fomos nós que amamos a Deus, mas foi ele que nos amou e enviou o seu Filho como vítima de reparação pelos nossos pecados."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 71(72)",
+            "refrao": "Os reis de toda a terra hão de adorar-vos, ó Senhor!",
+            "texto": "— Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n— Das montanhas venha a paz a todo o povo, e desça das colinas a justiça! Este Rei defenderá os que são pobres, os filhos dos humildes salvará.\n— Nos seus dias a justiça florirá e grande paz, até que a lua perca o brilho! De mar a mar estenderá o seu domínio, e desde o rio até os confins de toda a terra!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mc 6, 34-44",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+            "texto": "Naquele tempo, 34Jesus viu uma numerosa multidão e teve compaixão, porque eram como ovelhas sem pastor. Começou, pois, a ensinar-lhes muitas coisas. 35Quando estava ficando tarde, os discípulos chegaram perto de Jesus e disseram: “Este lugar é deserto e já é tarde. 36Despede o povo, para que possa ir aos campos e povoados vizinhos comprar alguma coisa para comer”. 37Mas, Jesus respondeu: “Dai-lhes vós mesmos de comer”. Os discípulos perguntaram: “Queres que gastemos duzentos denários para comprar pão e dar-lhes de comer?” 38Jesus perguntou: “Quantos pães tendes? Ide ver”. Eles foram e responderam: “Cinco pães e dois peixes”. 39Então Jesus mandou que todos se sentassem na grama verde, formando grupos. 40E todos se sentaram, formando grupos de cem e de cinquenta pessoas. 41Depois Jesus pegou os cinco pães e os dois peixes, ergueu os olhos para o céu, pronunciou a bênção, partiu os pães e ia dando aos discípulos, para que os distribuíssem. Dividiu entre todos também os dois peixes. 42Todos comeram, ficaram satisfeitos, 43e recolheram doze cestos cheios de pedaços de pão e também dos peixes. 44O número dos que comeram os pães era de cinco mil homens."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Bendito aquele que vem em nome do Senhor: Deus é Senhor, ele nos iluminou. (Sl 117, 26s)",
+        "comunhao": "Pelo imenso amor com que nos amou, Deus mandou-nos o seu Filho em carne semelhante à do pecado e por causa do pecado. (Ef 2, 4; Rm 8, 3)"
       }
     }
   }
