@@ -1,8 +1,15 @@
 {
   "fonte": "Vatican News",
   "feed": "https://www.vaticannews.va/pt.rss.xml",
-  "atualizadoEm": "2026-12-29T17:22:24.6035076+00:00",
+  "atualizadoEm": "2026-12-30T01:54:35.0039591+00:00",
   "noticias": [
+    {
+      "titulo": "Cuba e Estados Unidos: o empenho da Santa Sé em prol do diálogo",
+      "resumo": "Pouco mais de dez anos após os marcos desse processo, as tensões renovadas entre Cuba e os EUA suscitam preocupação quanto ao futuro da ilha. Apesar disso, a Santa Sé e a Igreja local nunca deixaram de promover iniciativas de caráter humanitário. Um…",
+      "url": "https://www.vaticannews.va/pt/vaticano/news/2026-12/cuba-estados-unidos-america-trump-papa-vaticano-francisco-leao.html",
+      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/12/04/00178_CUBA1998.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+      "publicadaEm": "2026-12-29T18:00:00.0000000+00:00"
+    },
     {
       "titulo": "Lusofonias – Paz, com a inspiração da Mãe",
       "resumo": "O Ano Novo inicia com a proteção especial de Santa Maria Mãe de Deus e, desde há muito, o primeiro de Janeiro é o Dia Mundial da Paz. Assim, juntando as peças, olhamos para Maria como Rainha da Paz. Estamos bem.",
@@ -16,13 +23,6 @@
       "url": "https://www.vaticannews.va/pt/mundo/news/2026-12/eua-cuba-ataque-onu-guterres-abter-se-qualquer-acao-militar.html",
       "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/10/21/05/1729482198447.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
       "publicadaEm": "2026-12-29T13:44:00.0000000+00:00"
-    },
-    {
-      "titulo": "Leão XIV em 2026, o Papa em missão pelo mundo, entre fragilidade e beleza",
-      "resumo": "Do fechamento da Porta Santa do Jubileu à bênção Urbi et Orbi no Natal: doze meses cheios de compromissos e viagens, que viram Leão XIV percorrer as fronteiras da Igreja com sua mensagem de paz, unidade e acolhimento, levando a resposta de amor do…",
-      "url": "https://www.vaticannews.va/pt/papa/news/2026-12/2026-leao-papa-missao-mundo-video.html",
-      "imagem": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/07/04/2026-07-04-visita-pastorale-a-lampedusa---sosta-alla-porta-deuro/1783151461807.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-      "publicadaEm": "2026-12-29T13:32:00.0000000+00:00"
     }
   ]
 }
