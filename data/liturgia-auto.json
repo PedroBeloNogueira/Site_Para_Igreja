@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2026-12-31T01:45:03.984Z",
+  "atualizadoEm": "2026-12-31T17:18:15.709Z",
   "liturgias": {
-    "2026-12-30": {
-      "data": "30/12/2026",
-      "liturgia": "6º Dia na Oitava de Natal",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Concedei, ó Deus todo-poderoso, que o novo nascimento do vosso Filho em nossa carne nos liberte da antiga escravidão que nos mantém sob o jugo do pecado. Por nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Acolhei benigno, Senhor, as oferendas do vosso povo, para que alcancemos pelos celestes sacramentos o que filialmente professamos pela fé. Por Cristo, nosso Senhor.",
-        "comunhao": "Ó Deus, que vindes ao nosso encontro pela participação neste sacramento, realizai em nossos corações os efeitos de sua força, para que, ao recebermos o vosso dom, sejamos a ele configurados. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "1Jo 2, 12-17",
-            "titulo": "Leitura da Primeira Carta de São João",
-            "texto": "12Eu vos escrevo, filhinhos: os vossos pecados foram perdoados por meio do seu nome. 13Eu vos escrevo, pais: vós conheceis aquele que é desde o princípio. Eu vos escrevo, jovens: vós vencestes o Maligno. 14Já vos escrevi, filhinhos: vós conheceis o Pai. Já vos escrevi, jovens: vós sois fortes, a Palavra de Deus permanece em vós e vencestes o Maligno. 15Não ameis o mundo, nem o que há no mundo. Se alguém ama o mundo, não está nele o amor do Pai. 16Porque tudo o que há no mundo – as paixões da natureza, a concupiscência dos olhos e a ostentação da riqueza – não vem do Pai, mas do mundo. 17Ora, o mundo passa, e também a sua concupiscência; mas aquele que faz a vontade de Deus permanece para sempre."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 95(96)",
-            "refrao": "O céu se rejubile e exulte a terra!",
-            "texto": "— Ó família das nações, dai ao Senhor, ó nações, dai ao Senhor poder e glória, dai-lhe a glória que é devida ao seu nome!\n— Oferecei um sacrifício nos seus átrios, adorai-o no esplendor da santidade, terra inteira, estremecei diante dele!\n— Publicai entre as nações: “Reina o Senhor!” Ele firmou o universo inabalável, e os povos ele julga com justiça."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Lc 2, 36-40",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
-            "texto": "Naquele tempo, 36havia também uma profetisa, chamada Ana, filha de Fanuel, da tribo de Aser. Era de idade muito avançada; quando jovem, tinha sido casada e vivera sete anos com o marido. 37Depois ficara viúva, e agora já estava com oitenta e quatro anos. Não saía do Templo, dia e noite servindo a Deus com jejuns e orações. 38Ana chegou nesse momento e pôs-se a louvar a Deus e a falar do menino a todos os que esperavam a libertação de Jerusalém. 39Depois de cumprirem tudo, conforme a Lei do Senhor, voltaram à Galileia, para Nazaré, sua cidade. 40O menino crescia e tornava-se forte, cheio de sabedoria; e a graça de Deus estava com ele."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Quando um tranquilo silêncio envolvia todas as coisas e a noite chegava ao meio do seu curso, a vossa palavra onipotente, Senhor, desceu do céu, do vosso trono real. (Cf. Sb 18, 14-15)",
-        "comunhao": "De sua plenitude todos nós recebemos graça por graça. (Cf. Jo 1, 16)"
-      }
-    },
     "2026-12-31": {
       "data": "31/12/2026",
       "liturgia": "7º Dia na Oitava de Natal",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "Bendito aquele que vem em nome do Senhor: Deus é Senhor, ele nos iluminou. (Sl 117, 26s)",
         "comunhao": "Pelo imenso amor com que nos amou, Deus mandou-nos o seu Filho em carne semelhante à do pecado e por causa do pecado. (Ef 2, 4; Rm 8, 3)"
+      }
+    },
+    "2027-01-06": {
+      "data": "06/01/2027",
+      "liturgia": "4ª feira do Tempo do Natal depois da Epifania",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, luz de todas as nações, concedei aos povos da terra viver em perene paz, e infundi em nossos corações aquela luz admirável que fizestes brilhar nos corações dos nossos pais. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Ó Deus, fonte da verdadeira devoção e da paz, concedei que vos honremos dignamente com esta oferenda e, pela fiel participação nos sagrados mistérios, sejam reforçados os laços que nos unem. Por Cristo, nosso Senhor.",
+        "comunhao": "Senhor, que o vosso povo, sustentado com tantas graças, possa receber hoje e sempre os dons do vosso amor, para que, confortado pelos bens transitórios, busque com mais confiança os bens eternos. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 4, 11-18",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "11Caríssimos, se Deus nos amou assim, nós também devemos amar-nos uns aos outros. 12Ninguém jamais viu a Deus. Se nos amamos uns aos outros, Deus permanece conosco e seu amor é plenamente realizado entre nós. 13A prova de que permanecemos com ele, e ele conosco, é que ele nos deu o seu Espírito. 14E nós vimos, e damos testemunho, que o Pai enviou o seu Filho como Salvador do mundo. 15Todo aquele que proclama que Jesus é o Filho de Deus, Deus permanece com ele, e ele com Deus. 16E nós conhecemos o amor que Deus tem para conosco, e acreditamos nele. Deus é amor: quem permanece no amor, permanece com Deus, e Deus permanece com ele. 17Nisto se realiza plenamente o seu amor para conosco: em nós termos plena confiança no dia do julgamento, porque, tal como Jesus, nós somos neste mundo. 18No amor não há temor. Ao contrário, o perfeito amor lança fora o temor, pois o temor implica castigo, e aquele que teme não chegou à perfeição do amor."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 71(72)",
+            "refrao": "As nações de toda a terra, hão de adorar-vos, ó Senhor!",
+            "texto": "— Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n— Os reis de Társis e das ilhas hão de vir e oferecer-lhe seus presentes e seus dons; e também os reis de Seba e de Sabá hão de trazer-lhe oferendas e tributos. Os reis de toda a terra hão de adorá-lo, e de todas as nações hão de servi-lo.\n— Libertará o indigente que suplica, e o pobre ao qual ninguém quer ajudar. Terá pena do indigente e do infeliz, e a vida dos humildes salvará."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Mc 6, 45-52",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Marcos",
+            "texto": "Depois de saciar os cinco mil homens, 45Jesus obrigou os discípulos a entrarem na barca e irem na frente para Betsaida, na outra margem, enquanto ele despedia a multidão. 46Logo depois de se despedir deles, subiu ao monte para rezar.\n47Ao anoitecer, a barca estava no meio do mar e Jesus sozinho em terra. 48Ele viu os discípulos cansados de remar, porque o vento era contrário. Então, pelas três da madrugada, Jesus foi até eles andando sobre as águas, e queria passar na frente deles.\n49Quando os discípulos o viram andando sobre o mar, pensaram que era um fantasma e começaram a gritar. 50Com efeito, todos o tinham visto e ficaram assustados. Mas Jesus logo falou: “Coragem, sou eu! Não tenhais medo!” 51Então subiu com eles na barca. E o vento cessou. Mas os discípulos ficaram ainda mais espantados, 52porque não tinham compreendido nada a respeito dos pães. O coração deles estava endurecido."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "O povo que andava na escuridão viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu. (Is 9, 2)",
+        "comunhao": "A vida, que estava no Pai, manifestou-se e apareceu a nós. (Cf. 1Jo 1, 2)"
       }
     }
   }
