@@ -1,46 +1,6 @@
 {
-  "atualizadoEm": "2027-01-01T01:56:12.815Z",
+  "atualizadoEm": "2027-01-01T17:33:52.525Z",
   "liturgias": {
-    "2026-12-31": {
-      "data": "31/12/2026",
-      "liturgia": "7º Dia na Oitava de Natal",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Deus eterno e todo-poderoso, que estabelecestes o princípio e a perfeição de toda religião no nascimento do vosso Filho, concedei que sejamos contados entre os discípulos daquele que é a plenitude da salvação da humanidade. Ele, que é Deus, e convosco vive e reina, na unidade do Espirito Santo, por todos os séculos dos séculos.",
-        "oferendas": "Ó Deus, fonte da verdadeira devoção e da paz, concedei que vos honremos dignamente com esta oferenda e, pela fiel participação nos sagrados mistérios, sejam reforçados os laços que nos unem. Por Cristo, nosso Senhor.",
-        "comunhao": "Senhor, que o vosso povo, sustentado com tantas graças, possa receber hoje e sempre os dons do vosso amor, para que, confortado pelos bens transitórios, busque com mais confiança os bens eternos. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "1Jo 2, 18-21",
-            "titulo": "Leitura da Primeira Carta de São João",
-            "texto": "18Filhinhos, esta é a última hora. Ouvistes dizer que o Anticristo virá. Com efeito, muitos anticristos já apareceram. Por isso, sabemos que chegou a última hora. 19Eles saíram do nosso meio, mas não eram dos nossos, pois se fossem realmente dos nossos, teriam permanecido conosco. Mas era necessário ficar claro que nem todos são dos nossos. 20Vós já recebestes a unção do Santo, e todos tendes conhecimento. 21Se eu vos escrevi, não é porque ignorais a verdade, mas porque a conheceis, e porque nenhuma mentira provém da verdade."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 95",
-            "refrao": "O céu se rejubile e exulte a terra!",
-            "texto": "— Cantai ao Senhor Deus um canto novo, cantai ao Senhor Deus, ó terra inteira! Cantai e bendizei seu santo nome! Dia após dia anunciai sua salvação.\n— O céu se rejubile e exulte a terra, aplauda o mar com o que vive em suas águas; os campos com seus frutos rejubilem e exultem as florestas e as matas\n— na presença do Senhor, pois ele vem, porque vem para julgar a terra inteira. Governará o mundo todo com justiça, e os povos julgará com lealdade."
-          }
-        ],
-        "segundaLeitura": [],
-        "evangelho": [
-          {
-            "referencia": "Jo 1, 1-18",
-            "titulo": "Início do Evangelho de Jesus Cristo ✠ segundo João",
-            "texto": "1No princípio era a Palavra, e a Palavra estava com Deus; e a Palavra era Deus. 2No princípio, estava ela com Deus. 3Tudo foi feito por ela e sem ela nada se fez de tudo que foi feito. 4Nela estava a vida, e a vida era a luz dos homens. 5E a luz brilha nas trevas, e as trevas não conseguiram dominá-la.\n6Surgiu um homem enviado por Deus; seu nome era João. 7Ele veio como testemunha, para dar testemunho da luz, para que todos chegassem à fé por meio dele. 8Ele não era a luz, mas veio para dar testemunho da luz: 9daquele que era a luz de verdade, que, vindo ao mundo, ilumina todo ser humano.\n10A Palavra estava no mundo – e o mundo foi feito por meio dela – mas o mundo não quis conhecê-la. 11Veio para o que era seu, e os seus não a acolheram. 12Mas, a todos que a receberam, deu-lhes capacidade de se tornarem filhos de Deus, isto é, aos que acreditam em seu nome, 13pois estes não nasceram do sangue, nem da vontade da carne, nem da vontade do varão, mas de Deus mesmo.\n14E a Palavra se fez carne e habitou entre nós. E nós contemplamos a sua glória, glória que recebe do Pai como Filho unigênito, cheio de graça e de verdade. 15Dele, João dá testemunho, clamando: “Este é aquele de quem eu disse: ʽO que vem depois de mim passou à minha frente, porque ele existia antes de mimʼ”. 16De sua plenitude todos nós recebemos graça por graça. 17Pois por meio de Moisés foi dada a Lei, mas a graça e a verdade nos chegaram através de Jesus Cristo. 18A Deus, ninguém jamais viu. Mas o Unigênito de Deus, que está na intimidade do Pai, ele no-lo deu a conhecer."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Nasceu para nos um menino, foi-nos dado um filho, ele traz aos ombros a marca da realeza; o nome que lhe foi dado é: Conselheiro admirável. (Is 9, 5)",
-        "comunhao": "Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. (1Jo 4,9)"
-      }
-    },
     "2027-01-01": {
       "data": "01/01/2027",
       "liturgia": "Santa Maria, Mãe de Deus, Solenidade",
@@ -291,6 +251,46 @@
       "antifonas": {
         "entrada": "O povo que andava na escuridão viu uma grande luz; para os que habitavam nas sombras da morte, uma luz resplandeceu. (Is 9, 2)",
         "comunhao": "A vida, que estava no Pai, manifestou-se e apareceu a nós. (Cf. 1Jo 1, 2)"
+      }
+    },
+    "2027-01-07": {
+      "data": "07/01/2027",
+      "liturgia": "5ª feira do Tempo do Natal depois da Epifania",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus, que por vosso Filho fizestes surgir para todas as nações, a luz da vossa eternidade, concedei ao vosso povo conhecer a fulgurante glória do seu Redentor e, por ele, chegar à eterna claridade. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos dos séculos.",
+        "oferendas": "Aceitai, Senhor, as nossas oferendas, nesta admirável troca de dons, para que, oferecendo-vos o que nos destes, mereçamos acolher-vos em nós. Por Cristo, nosso Senhor.",
+        "comunhao": "Nós vos pedimos, ó Deus todo-poderoso, que a nossa vida seja sempre sustentada pela força dos vossos santos mistérios. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 4, 19–5, 4",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "Caríssimos, 19quanto a nós, amamos a Deus porque ele nos amou primeiro. 20Se alguém disser: “Amo a Deus”, mas entretanto odeia o seu irmão, é um mentiroso; pois quem não ama o seu irmão, a quem vê, não poderá amar a Deus, a quem não vê. 21E este é o mandamento que dele recebemos: aquele que ama a Deus, ame também o seu irmão. 5, 1Todo o que crê que Jesus é o Cristo nasceu de Deus, e quem ama aquele que gerou alguém, amará também aquele que dele nasceu. 2Podemos saber que amamos os filhos de Deus, quando amamos a Deus e guardamos os seus mandamentos. 3Pois isto é amar a Deus: observar os seus mandamentos. E os seus mandamentos não são pesados, 4pois todo o que nasceu de Deus vence o mundo. E esta é a vitória que venceu o mundo: a nossa fé."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 71(72)",
+            "refrao": "As nações de toda a terra hão de adorar-vos, ó Senhor!",
+            "texto": "— Dai ao Rei vossos poderes, Senhor Deus, vossa justiça ao descendente da realeza! Com justiça ele governe o vosso povo, com equidade ele julgue os vossos pobres.\n— Há de livrá-los da violência e opressão, pois vale muito o sangue deles a seus olhos! Hão de rezar também por ele sem cessar, bendizê-lo e honrá-lo cada dia.\n— Seja bendito o seu nome para sempre! E que dure como o sol sua memória! Todos os povos serão nele abençoados, todas as gentes cantarão o seu louvor!"
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 4, 14-22a",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+            "texto": "Naquele tempo, 14Jesus voltou para a Galileia, com a força do Espírito, e sua fama espalhou-se por toda a redondeza. 15Ele ensinava nas suas sinagogas e todos o elogiavam. 16E veio à cidade de Nazaré, onde se tinha criado. Conforme seu costume, entrou na sinagoga no sábado, e levantou-se para fazer a leitura.\n17Deram-lhe o livro do profeta Isaías. Abrindo o livro, Jesus achou a passagem em que está escrito: 18“O Espírito do Senhor está sobre mim, porque ele me consagrou com a unção para anunciar a Boa Nova aos pobres; enviou-me para proclamar a libertação aos cativos e aos cegos a recuperação da vista; para libertar os oprimidos 19e para proclamar um ano da graça do Senhor”.\n20Depois fechou o livro, entregou-o ao ajudante, e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele. 21Então começou a dizer-lhes: “Hoje se cumpriu esta passagem da Escritura que acabastes de ouvir”.\n22aTodos davam testemunho a seu respeito, admirados com as palavras cheias de encanto que saíam da sua boca."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "No princípio e antes dos séculos o Verbo era Deus, e dignou-se nascer como Salvador do mundo. (Cf. Jo 1, 1)",
+        "comunhao": "Pois Deus amou tanto o mundo, que deu o seu Filho Unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. (Cf. Jo 3, 16)"
       }
     }
   }
