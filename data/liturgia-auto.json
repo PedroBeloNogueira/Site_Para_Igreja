@@ -1,52 +1,6 @@
 {
-  "atualizadoEm": "2027-01-02T02:00:59.208Z",
+  "atualizadoEm": "2027-01-02T16:23:30.877Z",
   "liturgias": {
-    "2027-01-01": {
-      "data": "01/01/2027",
-      "liturgia": "Santa Maria, Mãe de Deus, Solenidade",
-      "cor": "Branco",
-      "oracoes": {
-        "coleta": "Ó Deus, que pela virgindade fecunda de Maria destes à humanidade o dom da salvação eterna, dai-nos contar sempre com a intercessão daquela que nos trouxe o autor da vida, Jesus Cristo. Ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
-        "oferendas": "Ó Deus, sois o início e o fim de tudo o que é bom, concedei que, na solenidade da Santa Mãe de Deus, possamos gloriar-nos com as primícias da vossa graça, e alegrar-nos com a sua plenitude. Por Cristo, nosso Senhor.",
-        "comunhao": "Senhor, cheios de júbilo, recebemos os sacramentos celestes; concedei que eles nos sejam úteis para a vida eterna, a nós que nos gloriamos em proclamar a Virgem Maria Mãe de Deus e Mãe da Igreja. Por Cristo, nosso Senhor.",
-        "extras": []
-      },
-      "leituras": {
-        "primeiraLeitura": [
-          {
-            "referencia": "Nm 6, 22-27",
-            "titulo": "Leitura do Livro dos Números",
-            "texto": "O Senhor falou a Moisés, dizendo: 23“Fala a Aarão e a seus filhos: Ao abençoar os filhos de Israel, dizei-lhes: 24‘O Senhor te abençoe e te guarde! 25O Senhor faça brilhar sobre ti a sua face, e se compadeça de ti! 26O Senhor volte para ti o seu rosto e te dê a paz!’ 27Assim invocarão o meu nome sobre os filhos de Israel, e eu os abençoarei”."
-          }
-        ],
-        "salmo": [
-          {
-            "referencia": "Sl 66",
-            "refrao": "Que Deus nos dê a sua graça e sua bênção.",
-            "texto": "— Que Deus nos dê a sua graça e sua bênção, e sua face resplandeça sobre nós! Que na terra se conheça o seu caminho e a sua salvação por entre os povos.\n— Exulte de alegria a terra inteira, pois julgais o universo com justiça; os povos governais com retidão, e guiais, em toda a terra, as nações.\n— Que as nações vos glorifiquem, ó Senhor, que todas as nações vos glorifiquem! Que o Senhor e nosso Deus nos abençoe, e o respeitem os confins de toda a terra"
-          }
-        ],
-        "segundaLeitura": [
-          {
-            "referencia": "Gl 4, 4-7",
-            "titulo": "Leitura da Carta de São Paulo aos Gálatas",
-            "texto": "Irmãos: 4Quando se completou o tempo previsto, Deus enviou o seu Filho, nascido de uma mulher, nascido sujeito à Lei, 5a fim de resgatar os que eram sujeitos à Lei e para que todos recebêssemos a filiação adotiva. 6E porque sois filhos, Deus enviou aos nossos corações o Espírito do seu Filho, que clama: Abá — ó Pai! 7Assim, já não és escravo, mas filho; e, se és filho, és também herdeiro: tudo isso por graça de Deus."
-          }
-        ],
-        "evangelho": [
-          {
-            "referencia": "Lc 2, 16-21",
-            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
-            "texto": "Naquele tempo, 16os pastores foram às pressas a Belém e encontraram Maria e José, e o recém-nascido deitado na manjedoura.17Tendo-o visto, contaram o que lhes fora dito sobre o menino. 18E todos os que ouviram os pastores ficaram maravilhados com aquilo que contavam.19Quanto a Maria, guardava todos esses fatos e meditava sobre eles em seu coração.20Os pastores voltaram, glorificando e louvando a Deus por tudo que tinham visto e ouvido, conforme lhes tinha sido dito. 21Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como fora chamado pelo anjo antes de ser concebido."
-          }
-        ],
-        "extras": []
-      },
-      "antifonas": {
-        "entrada": "Hoje a luz brilhará sobre nós, porque nasceu para nós o Senhor; ele será chamado Admirável, Deus, Príncipe da paz, Pai do mundo novo, o seu reino não terá fim. (Cf. Is 9, 2. 6; Lc 1, 33)",
-        "comunhao": "Jesus Cristo é o mesmo ontem e hoje e por toda a eternidade. (Hb 13, 8)"
-      }
-    },
     "2027-01-02": {
       "data": "02/01/2027",
       "liturgia": "Santos Basílio Magno e Gregório Nazianzeno, bispos e doutores da Igreja, Memória",
@@ -291,6 +245,46 @@
       "antifonas": {
         "entrada": "No princípio e antes dos séculos o Verbo era Deus, e dignou-se nascer como Salvador do mundo. (Cf. Jo 1, 1)",
         "comunhao": "Pois Deus amou tanto o mundo, que deu o seu Filho Unigênito, para que não morra todo o que nele crer, mas tenha a vida eterna. (Cf. Jo 3, 16)"
+      }
+    },
+    "2027-01-08": {
+      "data": "08/01/2027",
+      "liturgia": "6ª feira do Tempo do Natal depois da Epifania",
+      "cor": "Branco",
+      "oracoes": {
+        "coleta": "Ó Deus todo-poderoso, por meio da estrela revelastes aos Magos o nascimento do Salvador do mundo; manifestai também a nós o mistério de Cristo, para que cresçamos sempre mais na adesão a ele, que é Deus, e convosco vive e reina, na unidade do Espírito Santo, por todos os séculos do séculos.",
+        "oferendas": "Acolhei benigno, Senhor, nós vos pedimos, as oferendas do vosso povo, para que alcancemos pelos celestes sacramentos o que professamos filialmente pela fé. Por Cristo, nosso Senhor.",
+        "comunhao": "Ó Deus, que vindes ao nosso encontro pela participação neste sacramento, realizai em nossos corações os efeitos de sua força, para que, ao recebermos o vosso dom, sejamos a ele configurados. Por Cristo, nosso Senhor.",
+        "extras": []
+      },
+      "leituras": {
+        "primeiraLeitura": [
+          {
+            "referencia": "1Jo 5, 5-13",
+            "titulo": "Leitura da Primeira Carta de São João",
+            "texto": "Caríssimos, 5quem é o vencedor do mundo, senão aquele que crê que Jesus é o Filho de Deus? 6Este é o que veio pela água e pelo sangue: Jesus Cristo. (Não veio somente com a água, mas com a água e o sangue.) E o Espírito é que dá testemunho, porque o Espírito é a Verdade. 7Assim, são três que dão testemunho: 8o Espírito, a água e o sangue; e os três são unânimes. 9Se aceitamos o testemunho dos homens, o testemunho de Deus é maior. Este é o testemunho de Deus, pois ele deu testemunho a respeito de seu Filho. 10Aquele que crê no Filho de Deus tem este testemunho dentro de si. Aquele que não crê em Deus faz dele um mentiroso, porque não crê no testemunho que Deus deu a respeito de seu Filho. 11E o testemunho é este: Deus nos deu a vida eterna, e esta vida está em seu Filho. 12Quem tem o Filho, tem a vida; quem não tem o Filho não tem a vida. 13Eu vos escrevo estas coisas a vós que acreditastes no nome do Filho de Deus, para que saibais que possuís a vida eterna."
+          }
+        ],
+        "salmo": [
+          {
+            "referencia": "Sl 147(147B)",
+            "refrao": "Glorifica o Senhor, Jerusalém!",
+            "texto": "— Glorifica o Senhor, Jerusalém! Ó Sião, canta louvores ao teu Deus! Pois reforçou com segurança as tuas portas, e os teus filhos em teu seio abençoou;\n— a paz em teus limites garantiu e te dá como alimento a flor do trigo. Ele envia suas ordens para a terra, e a palavra que ele diz corre veloz.\n— Anuncia a Jacó sua palavra, seus preceitos, suas leis a Israel. Nenhum povo recebeu tanto carinho, a nenhum outro revelou os seus preceitos."
+          }
+        ],
+        "segundaLeitura": [],
+        "evangelho": [
+          {
+            "referencia": "Lc 5, 12-16",
+            "titulo": "Proclamação do Evangelho de Jesus Cristo ✠ segundo Lucas",
+            "texto": "12Aconteceu que Jesus estava numa cidade, e havia aí um homem leproso. Vendo Jesus, o homem caiu a seus pés, e pediu: “Senhor, se queres, tu tens o poder de me purificar”. 13Jesus estendeu a mão, tocou nele, e disse: “Eu quero, fica purificado”. E, imediatamente, a lepra o deixou. 14E Jesus recomendou-lhe: “Não digas nada a ninguém. Vai mostrar-te ao sacerdote e oferece pela purificação o prescrito por Moisés como prova de tua cura”.\n15Não obstante, sua fama ia crescendo, e numerosas multidões acorriam para ouvi-lo e serem curadas de suas enfermidades. 16Ele, porém, se retirava para lugares solitários e se entregava à oração."
+          }
+        ],
+        "extras": []
+      },
+      "antifonas": {
+        "entrada": "Para os retos de coração surgiu nas trevas uma luz: o Senhor cheio de compaixão, justo e misericordioso. (Cf. Sl 111, 4)",
+        "comunhao": "Foi assim que o amor de Deus se manifestou entre nós. Deus enviou o seu Filho único ao mundo, para que tenhamos vida por meio dele. (1Jo 4, 9)"
       }
     }
   }
